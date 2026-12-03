@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 11:29+0000\n"
-"PO-Revision-Date: 2026-11-26 18:18+0000\n"
+"PO-Revision-Date: 2026-12-03 15:52+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: src/Env.jsx:22
 msgid "Key must not be empty"
@@ -72,7 +72,7 @@ msgstr "Izveidots"
 #: src/util.tsx:41 src/ImageRunModal.jsx:63 src/ContainerHealthLogs.jsx:30
 #: src/Containers.jsx:198 src/Containers.jsx:213 src/PodActions.jsx:152
 msgid "Restart"
-msgstr "Restartēt"
+msgstr "Pārstartēt"
 
 #: src/util.tsx:41 src/util.tsx:44 src/ImageUsedBy.jsx:37
 msgid "Running"
@@ -246,7 +246,7 @@ msgstr "Veidojot tēlu, pauzēt konteineru"
 #: src/ContainerCommitModal.jsx:131
 msgid ""
 "Docker format is useful when sharing the image with Docker or Moby Engine"
-msgstr "Docker formāts noder, kopīgojot tēlu ar Docker vai Moby Engine"
+msgstr "Docker formāts noder, koplietojot tēlu ar Docker vai Moby Engine"
 
 #: src/ContainerCommitModal.jsx:132
 msgid "Use legacy Docker format"
@@ -552,7 +552,7 @@ msgstr "Konteinera nosaukums"
 
 #: src/ImageRunModal.jsx:828 src/Images.jsx:161 src/Containers.jsx:528
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: src/ImageRunModal.jsx:833
 msgid "Owner help"
@@ -674,11 +674,11 @@ msgstr "Palielināt CPU daļas"
 
 #: src/ImageRunModal.jsx:1003
 msgid "Restart policy"
-msgstr "Restartēšanas politika"
+msgstr "Pārstartēšanas politika"
 
 #: src/ImageRunModal.jsx:1005 src/ImageRunModal.jsx:1013
 msgid "Restart policy help"
-msgstr "Restartēšanas politikas palīdzība"
+msgstr "Pārstartēšanas politikas palīdzība"
 
 #: src/ImageRunModal.jsx:1007
 msgid ""
@@ -686,14 +686,14 @@ msgid ""
 "starting containers may not work in some circumstances, such as when "
 "ecryptfs, systemd-homed, NFS, or 2FA are used on a user account."
 msgstr ""
-"Restartēšanas politika, kas jāievēro, kad konteineri beidz darbu. Linger "
+"Pārstartēšanas politika, kas jāievēro, kad konteineri beidz darbu. Linger "
 "izmantošana automātiski palaižamiem konteineriem dažos gadījumos var "
 "nedarboties, piemēram, ja lietotāja kontā tiek izmantots ecryptfs, systemd-"
 "homed, NFS vai 2FA."
 
 #: src/ImageRunModal.jsx:1007
 msgid "Restart policy to follow when containers exit."
-msgstr "Restartēšanas politika, kas jāievēro, kad konteineri beidz darbu."
+msgstr "Pārstartēšanas politika, kas jāievēro, kad konteineri beidz darbu."
 
 #: src/ImageRunModal.jsx:1016
 msgid "No"
@@ -980,7 +980,7 @@ msgstr "Atjaunot konteineru $0"
 
 #: src/ContainerRestoreModal.jsx:52 src/ContainerCheckpointModal.jsx:49
 msgid "Keep all temporary checkpoint files"
-msgstr "Paturēt visus pagaidu kontrolpunkta failus"
+msgstr "Paturēt visas pagaidu kontrolpunkta datnes"
 
 #: src/ContainerRestoreModal.jsx:54
 msgid "Restore with established TCP connections"
@@ -1185,23 +1185,23 @@ msgstr "Neizdevās pauzēt konteineru $0"
 
 #: src/Containers.jsx:146
 msgid "Failed to restart container $0"
-msgstr "Neizdevās restartēt konteineru $0"
+msgstr "Neizdevās pārstartēt konteineru $0"
 
 #: src/Containers.jsx:154
 msgid "Failed to restart quadlet $0"
-msgstr "Neizdevās restartēt quadlet $0"
+msgstr "Neizdevās pārstartēt quadlet $0"
 
 #: src/Containers.jsx:217 src/PodActions.jsx:160
 msgid "Force restart"
-msgstr "Piespiedu restartēšana"
+msgstr "Piespiedu pārstartēšana"
 
 #: src/Containers.jsx:225 src/PodActions.jsx:199
 msgid "Pause"
-msgstr "Pauze"
+msgstr "Pauzēt"
 
 #: src/Containers.jsx:232 src/PodActions.jsx:184
 msgid "Resume"
-msgstr "Turpināt"
+msgstr "Atsākt"
 
 #: src/Containers.jsx:255 src/PodActions.jsx:169
 msgid "Start"
@@ -1386,7 +1386,7 @@ msgstr "Neizdevās apturēt podu $0"
 
 #: src/PodActions.jsx:117 src/PodActions.jsx:124
 msgid "Failed to restart pod $0"
-msgstr "Neizdevās restartēt podu $0"
+msgstr "Neizdevās pārstartēt podu $0"
 
 #: src/PodActions.jsx:180
 msgid "Failed to resume pod $0"
