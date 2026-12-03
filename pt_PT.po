@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 11:29+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2025-05-16 21:59+0000\n"
 "Last-Translator: Rui Cruz <rmfc27@outlook.pt>\n"
 "Language-Team: Portuguese (Portugal) <https://translate.fedoraproject.org/"
@@ -21,138 +21,359 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.11.3\n"
 
-#: src/Env.jsx:22
-msgid "Key must not be empty"
-msgstr ""
+#: src/ContainerCheckpointModal.jsx:33
+msgid "Failed to checkpoint container $0"
+msgstr "Falha ao verificar o contentor $0"
 
-#: src/Env.jsx:24
-msgid "Key must not begin with a digit"
-msgstr ""
+#: src/ContainerCheckpointModal.jsx:46
+msgid "Checkpoint container $0"
+msgstr "Verificar contentor $0"
 
-#: src/Env.jsx:26
-#, fuzzy
-#| msgid "Set container on build variables"
-msgid "Key contains invalid characters"
-msgstr "Definir ''container'' nas variáveis de criação"
+#: src/ContainerCheckpointModal.jsx:49 src/ContainerRestoreModal.jsx:52
+msgid "Keep all temporary checkpoint files"
+msgstr "Manter todos os ficheiros de controlo temporários"
 
-#: src/Env.jsx:67
-msgid "Key"
-msgstr "Chave"
+#: src/ContainerCheckpointModal.jsx:51
+msgid "Leave running after writing checkpoint to disk"
+msgstr "Deixar em execução após a escrita do ponto de controlo para disco"
 
-#: src/Env.jsx:83
-msgid "Value"
-msgstr "Valor"
+#: src/ContainerCheckpointModal.jsx:54
+msgid "Support preserving established TCP connections"
+msgstr "Suportar preservação das ligações TCP estabelecidas"
 
-#: src/Env.jsx:101 src/PublishPort.jsx:135 src/Volume.jsx:87
-msgid "Remove item"
-msgstr "Remover item"
+#: src/ContainerCheckpointModal.jsx:63 src/Containers.jsx:246
+msgid "Checkpoint"
+msgstr "Ponto de controlo"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ContainerDetails.jsx:18
-msgid "Exited"
-msgstr "Saiu"
-
-#: src/util.tsx:41 src/util.tsx:44
-msgid "Paused"
-msgstr "Em pausa"
-
-#: src/util.tsx:41 src/util.tsx:44
-msgid "Stopped"
-msgstr "Parado"
-
-#: src/util.tsx:41
-#, fuzzy
-#| msgid "removing"
-msgid "Removing"
-msgstr "a remover"
-
-#: src/util.tsx:41
-msgid "Configured"
-msgstr "Configurado"
-
-#: src/util.tsx:41 src/util.tsx:44 src/PruneUnusedContainersModal.jsx:69
-#: src/Images.jsx:191 src/ImageHistory.jsx:34 src/ContainerDetails.jsx:81
-msgid "Created"
-msgstr "Criado"
-
-#: src/util.tsx:41 src/ImageRunModal.jsx:63 src/ContainerHealthLogs.jsx:30
-#: src/Containers.jsx:198 src/Containers.jsx:213 src/PodActions.jsx:152
-msgid "Restart"
-msgstr "Reiniciar"
-
-#: src/util.tsx:41 src/util.tsx:44 src/ImageUsedBy.jsx:37
-msgid "Running"
-msgstr "A executar"
-
-#: src/util.tsx:44
-msgid "Error"
-msgstr "Erro"
-
-#: src/Notification.tsx:38 src/Images.jsx:62
-msgid "Error message"
-msgstr "Mensagem de erro"
-
-#: src/ContainerDeleteModal.jsx:26
-msgid "Failed to remove container $0"
-msgstr "Não foi possível remover o 'container' $0"
-
-#: src/ContainerDeleteModal.jsx:36 src/ForceRemoveModal.jsx:22
-msgid "Delete $0?"
-msgstr "Eliminar $0?"
-
-#: src/ContainerDeleteModal.jsx:40
-msgid "Deleting a container will erase all data in it."
-msgstr "A eliminação de um contentor irá apagar todos os dados nele contidos."
-
-#: src/ContainerDeleteModal.jsx:43 src/Images.jsx:459 src/Containers.jsx:290
-#: src/PodActions.jsx:68 src/PodActions.jsx:215
-msgid "Delete"
-msgstr "Eliminar"
-
-#: src/ContainerDeleteModal.jsx:44 src/PruneUnusedImagesModal.jsx:113
-#: src/ContainerCommitModal.jsx:167 src/ImageDeleteModal.jsx:126
-#: src/ImageSearchModal.jsx:226 src/ContainerRenameModal.jsx:100
-#: src/PodCreateModal.jsx:223 src/ImageRunModal.jsx:1233
-#: src/PruneUnusedContainersModal.jsx:112 src/ContainerRestoreModal.jsx:73
-#: src/ContainerCheckpointModal.jsx:67 src/PodActions.jsx:72
-#: src/ForceRemoveModal.jsx:34
+#: src/ContainerCheckpointModal.jsx:67 src/PruneUnusedContainersModal.jsx:112
+#: src/ForceRemoveModal.jsx:34 src/ContainerRenameModal.jsx:100
+#: src/ImageSearchModal.jsx:226 src/PodActions.jsx:72
+#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:73
+#: src/ContainerCommitModal.jsx:167 src/ImageRunModal.jsx:1233
+#: src/ImageDeleteModal.jsx:126 src/ContainerDeleteModal.jsx:44
+#: src/PruneUnusedImagesModal.jsx:113
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/PruneUnusedImagesModal.jsx:38
-msgid "Delete unused system images:"
-msgstr "Eliminar imagens de sistema não utilizadas:"
+#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
+#: src/app.jsx:677 src/Images.jsx:145
+msgid "system"
+msgstr "sistema"
 
-#: src/PruneUnusedImagesModal.jsx:39
-msgid "Delete unused images of user $0:"
-msgstr "Eliminar imagens inutilizadas do utilizador $0:"
-
-#: src/PruneUnusedImagesModal.jsx:55 src/ContainerIntegration.jsx:124
+#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519
+#: src/Images.jsx:145
 #, fuzzy
-#| msgid "No images"
-msgid "Show more"
-msgstr "Sem imagens"
+#| msgid "user"
+msgid "user:"
+msgstr "utilizador"
 
-#: src/PruneUnusedImagesModal.jsx:74
+#: src/PruneUnusedContainersModal.jsx:61
 #, fuzzy
 #| msgid "Failed to remove container $0"
-msgid "Failed to prune unused images"
+msgid "Failed to prune unused containers"
 msgstr "Não foi possível remover o 'container' $0"
 
-#: src/PruneUnusedImagesModal.jsx:91 src/Images.jsx:385
+#: src/PruneUnusedContainersModal.jsx:68 src/PodCreateModal.jsx:153
+#: src/ImageRunModal.jsx:810
+msgid "Name"
+msgstr "Nome"
+
+#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:41 src/util.tsx:44
+#: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:81 src/Images.jsx:191
+msgid "Created"
+msgstr "Criado"
+
+#: src/PruneUnusedContainersModal.jsx:75 src/Containers.jsx:772
+#: src/AutoUpdateModal.jsx:121 src/ImageSearchModal.jsx:147
+#: src/ContainerHeader.tsx:32 src/PodCreateModal.jsx:171
+#: src/ImageRunModal.jsx:831 src/Images.jsx:190
+msgid "Owner"
+msgstr "Dono"
+
+#: src/PruneUnusedContainersModal.jsx:94 src/Containers.jsx:341
 #, fuzzy
 #| msgid "Get new image"
-msgid "Prune unused images"
+msgid "Prune unused containers"
 msgstr "Obter nova imagem"
 
-#: src/PruneUnusedImagesModal.jsx:107 src/PruneUnusedImagesModal.jsx:111
+#: src/PruneUnusedContainersModal.jsx:96
 #, fuzzy
-#| msgid "Run image"
-msgid "Pruning images"
-msgstr "Executar Imagem"
+#| msgid "Images and running containers"
+msgid "Removes selected non-running containers"
+msgstr "Imagens e ''containers'' em execução"
 
-#: src/PruneUnusedImagesModal.jsx:111 src/PruneUnusedContainersModal.jsx:110
+#: src/PruneUnusedContainersModal.jsx:106
+#: src/PruneUnusedContainersModal.jsx:110
+#, fuzzy
+#| msgid "No running containers"
+msgid "Pruning containers"
+msgstr "Sem ''containers'' em execução"
+
+#: src/PruneUnusedContainersModal.jsx:110 src/PruneUnusedImagesModal.jsx:111
 msgid "Prune"
 msgstr ""
+
+#: src/Containers.jsx:63
+msgid "Failed to force remove container $0"
+msgstr "Não foi possível forçar a remoção do 'container' $"
+
+#: src/Containers.jsx:73
+msgid "Deleting a running container will erase all data in it."
+msgstr ""
+"A eliminação de um contentor em execução irá apagar todos os dados nele "
+"contidos."
+
+#: src/Containers.jsx:88
+msgid "Failed to stop container $0"
+msgstr "Não foi possível para o 'container' $0"
+
+#: src/Containers.jsx:97
+#, fuzzy
+#| msgid "Failed to stop pod $0"
+msgid "Failed to stop quadlet $0"
+msgstr "Falha ao parar o 'pod' $0"
+
+#: src/Containers.jsx:106
+#, fuzzy
+#| msgid "Failed to start pod $0"
+msgid "Failed to start quadlet $0"
+msgstr "Falha ao iniciar o \"pod\" $0"
+
+#: src/Containers.jsx:112
+msgid "Failed to start container $0"
+msgstr "Não foi possível iniciar o \"container\" $0"
+
+#: src/Containers.jsx:121
+#, fuzzy
+#| msgid "Failed to remove container $0"
+msgid "Failed to resume container $0"
+msgstr "Não foi possível remover o 'container' $0"
+
+#: src/Containers.jsx:129
+#, fuzzy
+#| msgid "Failed to start container $0"
+msgid "Failed to pause container $0"
+msgstr "Não foi possível iniciar o \"container\" $0"
+
+#: src/Containers.jsx:147
+msgid "Failed to restart container $0"
+msgstr "Não foi possível reiniciar o 'container' $0"
+
+#: src/Containers.jsx:155
+#, fuzzy
+#| msgid "Failed to restart pod $0"
+msgid "Failed to restart quadlet $0"
+msgstr "Não foi possível reiniciar o 'pod' $0"
+
+#: src/Containers.jsx:183 src/ContainerRenameModal.jsx:95
+msgid "Rename"
+msgstr ""
+
+#: src/Containers.jsx:195 src/Containers.jsx:206 src/ContainerHealthLogs.jsx:31
+#: src/PodActions.jsx:137 src/ImageRunModal.jsx:64
+msgid "Stop"
+msgstr "Parar"
+
+#: src/Containers.jsx:199 src/Containers.jsx:214 src/ContainerHealthLogs.jsx:30
+#: src/util.tsx:41 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
+msgid "Restart"
+msgstr "Reiniciar"
+
+#: src/Containers.jsx:210 src/ContainerHealthLogs.jsx:32 src/PodActions.jsx:145
+#: src/ImageRunModal.jsx:65
+msgid "Force stop"
+msgstr "Forçar Parar"
+
+#: src/Containers.jsx:218 src/PodActions.jsx:160
+msgid "Force restart"
+msgstr "Forçar Reiniciar"
+
+#: src/Containers.jsx:226 src/PodActions.jsx:199
+msgid "Pause"
+msgstr "Pausar"
+
+#: src/Containers.jsx:233 src/PodActions.jsx:184
+msgid "Resume"
+msgstr "Retomar"
+
+#: src/Containers.jsx:256 src/PodActions.jsx:169
+msgid "Start"
+msgstr "Iniciar"
+
+#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:69
+msgid "Restore"
+msgstr "Restaurar"
+
+#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:154
+msgid "Commit"
+msgstr "Comprometer"
+
+#: src/Containers.jsx:291 src/PodActions.jsx:68 src/PodActions.jsx:215
+#: src/ContainerDeleteModal.jsx:43 src/Images.jsx:459
+msgid "Delete"
+msgstr "Eliminar"
+
+#: src/Containers.jsx:313
+msgid "Healthy"
+msgstr ""
+
+#: src/Containers.jsx:315
+msgid "Unhealthy"
+msgstr ""
+
+#: src/Containers.jsx:317
+msgid "Checking health"
+msgstr "Verificação de saúde"
+
+#: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
+msgid "Auto update"
+msgstr ""
+
+#: src/Containers.jsx:356
+#, fuzzy
+#| msgid "not available"
+msgid "Terminal not available"
+msgstr "indisponível"
+
+#: src/Containers.jsx:356
+msgid "This browser does not support WebGL2."
+msgstr ""
+
+#: src/Containers.jsx:361
+msgid "View $0 logs"
+msgstr ""
+
+#: src/Containers.jsx:456 src/Containers.jsx:457
+msgid "not available"
+msgstr "indisponível"
+
+#: src/Containers.jsx:456 src/Containers.jsx:457
+msgid "n/a"
+msgstr "n/d"
+
+#: src/Containers.jsx:477
+msgid "$0% of $1 limit"
+msgstr "$0% de $1 limite"
+
+#: src/Containers.jsx:493 src/Containers.jsx:1051
+msgid "service"
+msgstr ""
+
+#: src/Containers.jsx:544 src/ImageRunModal.jsx:828 src/Images.jsx:161
+msgid "Details"
+msgstr "Detalhes"
+
+#: src/Containers.jsx:551 src/ImageRunModal.jsx:1043
+msgid "Integration"
+msgstr ""
+
+#: src/Containers.jsx:556 src/ContainerHealthLogs.jsx:92
+msgid "Logs"
+msgstr "\"Logs\""
+
+#: src/Containers.jsx:570
+msgid "Console"
+msgstr "Terminal"
+
+#: src/Containers.jsx:588 src/ImageRunModal.jsx:1084
+msgid "Health check"
+msgstr ""
+
+#: src/Containers.jsx:652 src/Containers.jsx:655 src/Containers.jsx:773
+msgid "CPU"
+msgstr "CPU"
+
+#: src/Containers.jsx:659 src/Containers.jsx:662 src/Containers.jsx:774
+msgid "Memory"
+msgstr "Memória"
+
+#: src/Containers.jsx:670
+msgid "Click to see published ports"
+msgstr "Clique para ver as portas publicadas"
+
+#: src/Containers.jsx:679
+#, fuzzy
+#| msgid "Ports"
+msgid "ports"
+msgstr "Portas"
+
+#: src/Containers.jsx:685
+msgid "Click to see volumes"
+msgstr "Clique para ver os volumes"
+
+#: src/Containers.jsx:694
+#, fuzzy
+#| msgid "Volumes"
+msgid "volumes"
+msgstr "Volumes"
+
+#: src/Containers.jsx:771 src/AutoUpdateModal.jsx:105
+msgid "Container"
+msgstr "Contentor"
+
+#: src/Containers.jsx:775 src/ContainerDetails.jsx:86
+msgid "State"
+msgstr "Estado"
+
+#: src/Containers.jsx:776
+msgid "Actions"
+msgstr "Ações"
+
+#: src/Containers.jsx:784
+msgid "No containers"
+msgstr "Sem ''containers''"
+
+#: src/Containers.jsx:785
+msgid "No containers in this pod"
+msgstr "Nenhum ''container'' neste \"pod\""
+
+#: src/Containers.jsx:787 src/ImageUsedBy.jsx:15 src/Images.jsx:198
+msgid "Loading..."
+msgstr "A carregar..."
+
+#: src/Containers.jsx:789
+msgid "No containers that match the current filter"
+msgstr "Nenhum ''container'' corresponde ao filtro atual"
+
+#: src/Containers.jsx:791
+msgid "No running containers"
+msgstr "Sem ''containers'' em execução"
+
+#: src/Containers.jsx:920
+msgid "Show"
+msgstr "Mostrar"
+
+#: src/Containers.jsx:924 src/ContainerHeader.tsx:39 src/ImageRunModal.jsx:769
+#: src/ImageDeleteModal.jsx:105
+msgid "All"
+msgstr "Tudo"
+
+#: src/Containers.jsx:925
+msgid "Only running"
+msgstr "Apenas a executar"
+
+#: src/Containers.jsx:933 src/PodCreateModal.jsx:212
+msgid "Create pod"
+msgstr "Criar cápsula"
+
+#: src/Containers.jsx:941 src/ImageRunModal.jsx:1219 src/Images.jsx:439
+#: src/Images.jsx:448
+msgid "Create container"
+msgstr "Criar contentor"
+
+#: src/Containers.jsx:978 src/Containers.jsx:984 src/Containers.jsx:1019
+msgid "Containers"
+msgstr "Contentores"
+
+#: src/Containers.jsx:1030
+msgid "Create container in pod"
+msgstr "Criar contentor no pod"
+
+#: src/Containers.jsx:1050
+#, fuzzy
+#| msgid "podman"
+msgid "pod"
+msgstr "podman"
 
 #: src/PublishPort.jsx:26
 msgid "Must be a valid IP address"
@@ -216,128 +437,276 @@ msgstr "TCP"
 msgid "UDP"
 msgstr "UDP"
 
-#: src/ContainerCommitModal.jsx:40
-#, fuzzy
-#| msgid "Container name"
-msgid "Image name is required"
-msgstr "Nome do 'Container'"
+#: src/PublishPort.jsx:135 src/Env.jsx:101 src/Volume.jsx:87
+msgid "Remove item"
+msgstr "Remover item"
 
-#: src/ContainerCommitModal.jsx:49
-msgid "Image name is not unique"
+#: src/ContainerHealthLogs.jsx:25
+msgid "$0 second"
+msgid_plural "$0 seconds"
+msgstr[0] "$0 segundo"
+msgstr[1] "$0 segundos"
+
+#: src/ContainerHealthLogs.jsx:29 src/ImageRunModal.jsx:62
+msgid "No action"
 msgstr ""
 
-#: src/ContainerCommitModal.jsx:86
-msgid "Failed to commit container $0"
-msgstr "Não foi possível implementar ''container'' $0"
-
-#: src/ContainerCommitModal.jsx:95
+#: src/ContainerHealthLogs.jsx:46 src/AutoUpdateModal.jsx:107
 #, fuzzy
-#| msgid "Image name"
-msgid "New image name"
-msgstr "Nome da Imagem"
+#| msgid "State"
+msgid "Status"
+msgstr "Estado"
 
-#: src/ContainerCommitModal.jsx:103 src/ImageSearchModal.jsx:213
-msgid "Tag"
-msgstr "Etiqueta"
-
-#: src/ContainerCommitModal.jsx:110
-msgid "Author"
-msgstr "Autor"
-
-#: src/ContainerCommitModal.jsx:112
-msgid "Example, Your Name <yourname@example.com>"
-msgstr "Exemplo, o seu nome <oseunome@exemplo.com>"
-
-#: src/ContainerCommitModal.jsx:117 src/ImageDetails.jsx:56
-#: src/ImageRunModal.jsx:928 src/ImageRunModal.jsx:1086
-#: src/ContainerHealthLogs.jsx:50 src/ContainerDetails.jsx:44
+#: src/ContainerHealthLogs.jsx:50 src/ImageDetails.jsx:56
+#: src/ContainerCommitModal.jsx:117 src/ImageRunModal.jsx:928
+#: src/ImageRunModal.jsx:1086 src/ContainerDetails.jsx:44
 msgid "Command"
 msgstr "Comando"
 
-#: src/ContainerCommitModal.jsx:123
-msgid "Options"
+#: src/ContainerHealthLogs.jsx:54 src/ImageRunModal.jsx:1092
+msgid "Interval"
 msgstr ""
 
-#: src/ContainerCommitModal.jsx:127
-#, fuzzy
-#| msgid "No containers are using this image"
-msgid "Pause container when creating image"
-msgstr "Nenhum ''container'' está a utilizar esta imagem"
+#: src/ContainerHealthLogs.jsx:58 src/ImageRunModal.jsx:1161
+msgid "Retries"
+msgstr ""
 
-#: src/ContainerCommitModal.jsx:131
+#: src/ContainerHealthLogs.jsx:62 src/ImageRunModal.jsx:1138
+#, fuzzy
+#| msgid "Start podman"
+msgid "Start period"
+msgstr "Iniciar Podman"
+
+#: src/ContainerHealthLogs.jsx:66 src/ImageRunModal.jsx:1115
+msgid "Timeout"
+msgstr ""
+
+#: src/ContainerHealthLogs.jsx:70 src/ImageRunModal.jsx:1181
+#, fuzzy
+#| msgid "Checkpoint"
+msgid "When unhealthy"
+msgstr "Posto de controlo"
+
+#: src/ContainerHealthLogs.jsx:74
+msgid "Failing streak"
+msgstr ""
+
+#: src/ContainerHealthLogs.jsx:84
+#, fuzzy
+#| msgid "Failed to checkpoint container $0"
+msgid "Failed to run health check on container $0"
+msgstr "Falha ao verificar o ''container'' $0"
+
+#: src/ContainerHealthLogs.jsx:88
+msgid "Run health check"
+msgstr ""
+
+#: src/ContainerHealthLogs.jsx:95
+msgid "Last 5 runs"
+msgstr ""
+
+#: src/ContainerHealthLogs.jsx:95
+#, fuzzy
+#| msgid "Start"
+msgid "Started at"
+msgstr "Iniciar"
+
+#: src/ContainerHealthLogs.jsx:105
+msgid "Passed health run"
+msgstr ""
+
+#: src/ContainerHealthLogs.jsx:105
+msgid "Failed health run"
+msgstr "Falha no teste de saúde"
+
+#: src/AutoUpdateModal.jsx:26
+msgid "Failed"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:27
+msgid "Rolled back"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:28
+msgid "Updated"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:29
+#, fuzzy
+#| msgid "not available"
+msgid "Update available"
+msgstr "indisponível"
+
+#: src/AutoUpdateModal.jsx:30
+msgid "Up to date"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
+#: src/ContainerDetails.jsx:39 src/Images.jsx:189
+msgid "Image"
+msgstr "Imagem"
+
+#: src/AutoUpdateModal.jsx:119 src/util.tsx:44
+msgid "Error"
+msgstr "Erro"
+
+#: src/AutoUpdateModal.jsx:125 src/PodCreateModal.jsx:175
+#: src/ImageRunModal.jsx:838 src/ImageRunModal.jsx:873
+msgid "System"
+msgstr "Sistema"
+
+#: src/AutoUpdateModal.jsx:125 src/PodCreateModal.jsx:175
+#: src/ImageRunModal.jsx:873
+#, fuzzy
+#| msgid "User"
+msgid "User:"
+msgstr "Utilizador"
+
+#: src/AutoUpdateModal.jsx:137
+#, fuzzy
+#| msgid "Loading..."
+msgid "Updating..."
+msgstr "A carregar..."
+
+#: src/AutoUpdateModal.jsx:145
+#, fuzzy
+#| msgid "No containers"
+msgid "No auto-update containers"
+msgstr "Sem ''containers''"
+
+#: src/AutoUpdateModal.jsx:146
+msgid "There are no containers with an auto-update configuration."
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:147
+msgid "Checking for updates..."
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:154
+msgid "Update"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:160
+msgid "Close"
+msgstr ""
+
+#: src/ContainerTerminal.jsx:250
+msgid "Container is not running"
+msgstr "O contentor não está a funcionar"
+
+#: src/ContainerTerminal.jsx:254
+msgid "Error occurred while connecting console"
+msgstr "Ocorreu um erro ao ligar o terminal"
+
+#: src/ForceRemoveModal.jsx:22 src/ContainerDeleteModal.jsx:36
+msgid "Delete $0?"
+msgstr "Eliminar $0?"
+
+#: src/ForceRemoveModal.jsx:32 src/PodActions.jsx:68
+msgid "Force delete"
+msgstr "Forçar Eliminar"
+
+#: src/Env.jsx:22
+msgid "Key must not be empty"
+msgstr ""
+
+#: src/Env.jsx:24
+msgid "Key must not begin with a digit"
+msgstr ""
+
+#: src/Env.jsx:26
+#, fuzzy
+#| msgid "Set container on build variables"
+msgid "Key contains invalid characters"
+msgstr "Definir ''container'' nas variáveis de criação"
+
+#: src/Env.jsx:67
+msgid "Key"
+msgstr "Chave"
+
+#: src/Env.jsx:83
+msgid "Value"
+msgstr "Valor"
+
+#: src/ContainerRenameModal.jsx:32 src/ContainerRenameModal.jsx:43
+msgid "Container name is required."
+msgstr "O nome do contentor é obrigatório."
+
+#: src/ContainerRenameModal.jsx:36 src/PodCreateModal.jsx:122
 msgid ""
-"Docker format is useful when sharing the image with Docker or Moby Engine"
-msgstr ""
-"O formato Docker é útil para partilhar a imagem com o Docker ou o Moby Engine"
-
-#: src/ContainerCommitModal.jsx:132
-msgid "Use legacy Docker format"
+"Invalid characters. Name can only contain letters, numbers, and certain "
+"punctuation (_ . -)."
 msgstr ""
 
-#: src/ContainerCommitModal.jsx:142
-msgid "Commit container"
-msgstr "Autorizar contentor"
-
-#: src/ContainerCommitModal.jsx:143
-msgid "Create a new image based on the current state of the $0 container."
-msgstr "Cria uma nova imagem com base no estado atual do contentor $0."
-
-#: src/ContainerCommitModal.jsx:154 src/Containers.jsx:281
-msgid "Commit"
-msgstr "Comprometer"
-
-#: src/ContainerCommitModal.jsx:161
-#, fuzzy
-#| msgid "Force stop"
-msgid "Force commit"
-msgstr "Forçar Parar"
-
-#: src/ImageDeleteModal.jsx:53
-#, fuzzy
-#| msgid "Failed to force remove container $0"
-msgid "Failed to force remove image $0"
-msgstr "Não foi possível forçar a remoção do 'container' $"
-
-#: src/ImageDeleteModal.jsx:65
-#, fuzzy
-#| msgid "Hide intermediate images"
-msgid "intermediate image"
-msgstr "Ocultar imagens intermediárias"
-
-#: src/ImageDeleteModal.jsx:79
+#: src/ContainerRenameModal.jsx:52
 #, fuzzy
 #| msgid "Failed to remove container $0"
-msgid "Failed to remove image $0"
+msgid "Failed to rename container $0"
 msgstr "Não foi possível remover o 'container' $0"
 
-#: src/ImageDeleteModal.jsx:85
+#: src/ContainerRenameModal.jsx:66
 #, fuzzy
-#| msgid "Hide intermediate images"
-msgid "intermediate"
-msgstr "Ocultar imagens intermediárias"
+#| msgid "Container name"
+msgid "New container name"
+msgstr "Nome do 'Container'"
 
-#: src/ImageDeleteModal.jsx:98
-msgid "Delete $0 image?"
-msgstr "Eliminar $0 imagem?"
+#: src/ContainerRenameModal.jsx:84
+#, fuzzy
+#| msgid "Restore container $0"
+msgid "Rename container $0"
+msgstr "Restaurar o 'container' $0"
 
-#: src/ImageDeleteModal.jsx:103
-msgid "Multiple tags exist for this image. Select the tagged images to delete."
+#: src/app.jsx:51
+#, fuzzy
+#| msgid "user"
+msgid "user"
+msgstr "utilizador"
+
+#: src/app.jsx:690 src/ImageRunModal.jsx:855
+msgid "User"
+msgstr "Utilizador"
+
+#: src/app.jsx:842
+#, fuzzy
+#| msgid "Podman service is not active"
+msgid "Podman service failed"
+msgstr "O serviço Podman não está ativo"
+
+#: src/app.jsx:846
+msgid "Troubleshoot"
+msgstr "Resolução de problemas"
+
+#: src/ImageDetails.jsx:34
+msgid "Description"
 msgstr ""
-"Existem várias etiquetas para esta imagem. Selecione as imagens marcadas com "
-"etiqueta para excluir."
 
-#: src/ImageDeleteModal.jsx:105 src/ImageRunModal.jsx:769
-#: src/ContainerHeader.tsx:39 src/Containers.jsx:900
-msgid "All"
-msgstr "Tudo"
+#: src/ImageDetails.jsx:40
+msgid "Version"
+msgstr ""
 
-#: src/ImageDeleteModal.jsx:124
-msgid "Delete image"
-msgstr "Eliminar imagem"
+#: src/ImageDetails.jsx:46
+msgid "Links"
+msgstr ""
 
-#: src/ImageDeleteModal.jsx:124
-msgid "Delete tagged images"
-msgstr "Eliminar imagens marcadas"
+#: src/ImageDetails.jsx:49
+msgid "Documentation"
+msgstr ""
+
+#: src/ImageDetails.jsx:62 src/ImageRunModal.jsx:923
+msgid "Entrypoint"
+msgstr "Ponto de entrada"
+
+#: src/ImageDetails.jsx:68
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: src/ImageDetails.jsx:74 src/Images.jsx:194
+msgid "Used by"
+msgstr "Utilizador por"
+
+#: src/ImageDetails.jsx:80 src/ContainerIntegration.jsx:151
+msgid "Ports"
+msgstr "Portas"
 
 #: src/ImageSearchModal.jsx:97 src/ImageRunModal.jsx:389
 msgid "Failed to search for new images"
@@ -356,12 +725,6 @@ msgstr "Falha ao procurar por imagens: $0"
 #: src/ImageSearchModal.jsx:142
 msgid "Search for an image"
 msgstr "Procurar por uma imagem"
-
-#: src/ImageSearchModal.jsx:147 src/PodCreateModal.jsx:171
-#: src/ImageRunModal.jsx:831 src/PruneUnusedContainersModal.jsx:75
-#: src/Images.jsx:190 src/ContainerHeader.tsx:32 src/Containers.jsx:756
-msgid "Owner"
-msgstr "Dono"
 
 #: src/ImageSearchModal.jsx:158
 msgid "Search for"
@@ -406,73 +769,151 @@ msgstr ""
 msgid "Retry another term."
 msgstr "Nenhum resultado para $0. Por favor, tente novamente outro termo."
 
+#: src/ImageSearchModal.jsx:213 src/ContainerCommitModal.jsx:103
+msgid "Tag"
+msgstr "Etiqueta"
+
 #: src/ImageSearchModal.jsx:223
 msgid "Download"
 msgstr "Transferir"
 
-#: src/ImageDetails.jsx:34
-msgid "Description"
-msgstr ""
+#: src/util.tsx:41 src/util.tsx:44 src/ContainerDetails.jsx:18
+msgid "Exited"
+msgstr "Saiu"
 
-#: src/ImageDetails.jsx:40
-msgid "Version"
-msgstr ""
+#: src/util.tsx:41 src/util.tsx:44
+msgid "Paused"
+msgstr "Em pausa"
 
-#: src/ImageDetails.jsx:46
-msgid "Links"
-msgstr ""
+#: src/util.tsx:41 src/util.tsx:44
+msgid "Stopped"
+msgstr "Parado"
 
-#: src/ImageDetails.jsx:49
-msgid "Documentation"
-msgstr ""
-
-#: src/ImageDetails.jsx:62 src/ImageRunModal.jsx:923
-msgid "Entrypoint"
-msgstr "Ponto de entrada"
-
-#: src/ImageDetails.jsx:68
-msgid "Tags"
-msgstr "Etiquetas"
-
-#: src/ImageDetails.jsx:74 src/Images.jsx:194
-msgid "Used by"
-msgstr "Utilizador por"
-
-#: src/ImageDetails.jsx:80 src/ContainerIntegration.jsx:151
-msgid "Ports"
-msgstr "Portas"
-
-#: src/ContainerRenameModal.jsx:32 src/ContainerRenameModal.jsx:43
-msgid "Container name is required."
-msgstr "O nome do contentor é obrigatório."
-
-#: src/ContainerRenameModal.jsx:36 src/PodCreateModal.jsx:122
-msgid ""
-"Invalid characters. Name can only contain letters, numbers, and certain "
-"punctuation (_ . -)."
-msgstr ""
-
-#: src/ContainerRenameModal.jsx:52
+#: src/util.tsx:41
 #, fuzzy
-#| msgid "Failed to remove container $0"
-msgid "Failed to rename container $0"
-msgstr "Não foi possível remover o 'container' $0"
+#| msgid "removing"
+msgid "Removing"
+msgstr "a remover"
 
-#: src/ContainerRenameModal.jsx:66
-#, fuzzy
-#| msgid "Container name"
-msgid "New container name"
-msgstr "Nome do 'Container'"
+#: src/util.tsx:41
+msgid "Configured"
+msgstr "Configurado"
 
-#: src/ContainerRenameModal.jsx:84
-#, fuzzy
-#| msgid "Restore container $0"
-msgid "Rename container $0"
-msgstr "Restaurar o 'container' $0"
+#: src/util.tsx:41 src/util.tsx:44 src/ImageUsedBy.jsx:37
+msgid "Running"
+msgstr "A executar"
 
-#: src/ContainerRenameModal.jsx:95 src/Containers.jsx:182
-msgid "Rename"
+#: src/Volume.jsx:26
+msgid "Container path must not be empty"
+msgstr "O caminho do contentor não pode estar vazio"
+
+#: src/Volume.jsx:39
+msgid "Host path"
+msgstr "Caminho do anfitrião"
+
+#: src/Volume.jsx:53
+msgid "Container path"
+msgstr "Caminho de contentor"
+
+#: src/Volume.jsx:67
+msgid "Mode"
 msgstr ""
+
+#: src/Volume.jsx:69
+msgid "Writable"
+msgstr ""
+
+#: src/Volume.jsx:74
+#, fuzzy
+#| msgid "No SELinux label"
+msgid "SELinux"
+msgstr "Sem rótulo SELinux"
+
+#: src/Volume.jsx:78
+#, fuzzy
+#| msgid "No SELinux label"
+msgid "No label"
+msgstr "Sem rótulo SELinux"
+
+#: src/Volume.jsx:79
+msgid "Shared"
+msgstr "Partilhado"
+
+#: src/Volume.jsx:80
+msgid "Private"
+msgstr "Privado"
+
+#: src/ContainerHeader.tsx:46
+msgid "Type to filter…"
+msgstr "Digite para filtrar…"
+
+#: src/ImageHistory.jsx:34
+msgid "Created by"
+msgstr "Criado por"
+
+#: src/ImageHistory.jsx:34
+msgid "Size"
+msgstr "Tamanho"
+
+#: src/ImageHistory.jsx:34
+msgid "Comments"
+msgstr "Comentários"
+
+#: src/ImageHistory.jsx:60
+#, fuzzy
+#| msgid "Failed to download image $0:$1"
+msgid "Unable to load image history"
+msgstr "Não foi possível transferir a imagem $0:$1"
+
+#: src/ImageHistory.jsx:60 src/ContainerIntegration.jsx:135
+#, fuzzy
+#| msgid "Loading logs..."
+msgid "Loading details..."
+msgstr "A carregar os 'logs'..."
+
+#: src/PodActions.jsx:48
+#, fuzzy
+#| msgid "Force delete"
+msgid "Force delete pod $0?"
+msgstr "Forçar Eliminar"
+
+#: src/PodActions.jsx:49
+msgid "Delete pod $0?"
+msgstr "Eliminar cápsula $0?"
+
+#: src/PodActions.jsx:53
+#, fuzzy
+#| msgid "An error occured"
+msgid "An error occurred"
+msgstr "Ocorreu um erro"
+
+#: src/PodActions.jsx:55
+msgid "Empty pod $0 will be permanently removed."
+msgstr "A cápsula vazia $0 será eliminada permanentemente."
+
+#: src/PodActions.jsx:59
+msgid "Deleting this pod will remove the following containers:"
+msgstr "A eliminação deste pod removerá os seguintes contentores:"
+
+#: src/PodActions.jsx:85 src/PodActions.jsx:91
+msgid "Failed to start pod $0"
+msgstr "Falha ao iniciar o \"pod\" $0"
+
+#: src/PodActions.jsx:100 src/PodActions.jsx:107
+msgid "Failed to stop pod $0"
+msgstr "Falha ao parar o 'pod' $0"
+
+#: src/PodActions.jsx:117 src/PodActions.jsx:124
+msgid "Failed to restart pod $0"
+msgstr "Não foi possível reiniciar o 'pod' $0"
+
+#: src/PodActions.jsx:180
+msgid "Failed to resume pod $0"
+msgstr "Falha ao retomar o 'pod' $0"
+
+#: src/PodActions.jsx:195
+msgid "Failed to pause pod $0"
+msgstr "Falha ao pausar o 'pod' $0"
 
 #: src/PodCreateModal.jsx:97
 #, fuzzy
@@ -480,25 +921,9 @@ msgstr ""
 msgid "Pod failed to be created"
 msgstr "Não foi possível criar 'Container'"
 
-#: src/PodCreateModal.jsx:153 src/ImageRunModal.jsx:810
-#: src/PruneUnusedContainersModal.jsx:68
-msgid "Name"
-msgstr "Nome"
-
 #: src/PodCreateModal.jsx:156
 msgid "Pod name"
 msgstr ""
-
-#: src/PodCreateModal.jsx:175 src/ImageRunModal.jsx:838
-#: src/ImageRunModal.jsx:873
-msgid "System"
-msgstr "Sistema"
-
-#: src/PodCreateModal.jsx:175 src/ImageRunModal.jsx:873
-#, fuzzy
-#| msgid "User"
-msgid "User:"
-msgstr "Utilizador"
 
 #: src/PodCreateModal.jsx:183 src/ImageRunModal.jsx:1046
 msgid "No ports exposed"
@@ -525,32 +950,96 @@ msgstr "Volumes"
 msgid "Add volume"
 msgstr "Adicionar volume"
 
-#: src/PodCreateModal.jsx:212 src/Containers.jsx:909
-msgid "Create pod"
-msgstr "Criar cápsula"
-
 #: src/PodCreateModal.jsx:220 src/ImageRunModal.jsx:1230
 #, fuzzy
 #| msgid "Created"
 msgid "Create"
 msgstr "Criado"
 
-#: src/ContainerLogs.jsx:46
-msgid "Loading logs..."
-msgstr "A carregar os 'logs'..."
+#: src/Notification.tsx:38 src/Images.jsx:62
+msgid "Error message"
+msgstr "Mensagem de erro"
 
-#: src/ImageRunModal.jsx:62 src/ContainerHealthLogs.jsx:29
-msgid "No action"
+#: src/ContainerRestoreModal.jsx:36
+msgid "Failed to restore container $0"
+msgstr "Não foi possível restaurar o 'container' $0"
+
+#: src/ContainerRestoreModal.jsx:49
+msgid "Restore container $0"
+msgstr "Restaurar o 'container' $0"
+
+#: src/ContainerRestoreModal.jsx:54
+msgid "Restore with established TCP connections"
+msgstr "Restaurar com ligações TCP estabelecidas"
+
+#: src/ContainerRestoreModal.jsx:57
+msgid "Ignore IP address if set statically"
+msgstr "Ignorar o endereço IP, se definido estaticamente"
+
+#: src/ContainerRestoreModal.jsx:60
+msgid "Ignore MAC address if set statically"
+msgstr "Ignorar o endereço MAC, se definido estaticamente"
+
+#: src/ContainerCommitModal.jsx:40
+#, fuzzy
+#| msgid "Container name"
+msgid "Image name is required"
+msgstr "Nome do 'Container'"
+
+#: src/ContainerCommitModal.jsx:49
+msgid "Image name is not unique"
 msgstr ""
 
-#: src/ImageRunModal.jsx:64 src/ContainerHealthLogs.jsx:31
-#: src/Containers.jsx:194 src/Containers.jsx:205 src/PodActions.jsx:137
-msgid "Stop"
-msgstr "Parar"
+#: src/ContainerCommitModal.jsx:86
+msgid "Failed to commit container $0"
+msgstr "Não foi possível implementar ''container'' $0"
 
-#: src/ImageRunModal.jsx:65 src/ContainerHealthLogs.jsx:32
-#: src/Containers.jsx:209 src/PodActions.jsx:145
-msgid "Force stop"
+#: src/ContainerCommitModal.jsx:95
+#, fuzzy
+#| msgid "Image name"
+msgid "New image name"
+msgstr "Nome da Imagem"
+
+#: src/ContainerCommitModal.jsx:110
+msgid "Author"
+msgstr "Autor"
+
+#: src/ContainerCommitModal.jsx:112
+msgid "Example, Your Name <yourname@example.com>"
+msgstr "Exemplo, o seu nome <oseunome@exemplo.com>"
+
+#: src/ContainerCommitModal.jsx:123
+msgid "Options"
+msgstr ""
+
+#: src/ContainerCommitModal.jsx:127
+#, fuzzy
+#| msgid "No containers are using this image"
+msgid "Pause container when creating image"
+msgstr "Nenhum ''container'' está a utilizar esta imagem"
+
+#: src/ContainerCommitModal.jsx:131
+msgid ""
+"Docker format is useful when sharing the image with Docker or Moby Engine"
+msgstr ""
+"O formato Docker é útil para partilhar a imagem com o Docker ou o Moby Engine"
+
+#: src/ContainerCommitModal.jsx:132
+msgid "Use legacy Docker format"
+msgstr ""
+
+#: src/ContainerCommitModal.jsx:142
+msgid "Commit container"
+msgstr "Autorizar contentor"
+
+#: src/ContainerCommitModal.jsx:143
+msgid "Create a new image based on the current state of the $0 container."
+msgstr "Cria uma nova imagem com base no estado atual do contentor $0."
+
+#: src/ContainerCommitModal.jsx:161
+#, fuzzy
+#| msgid "Force stop"
+msgid "Force commit"
 msgstr "Forçar Parar"
 
 #: src/ImageRunModal.jsx:252
@@ -611,10 +1100,6 @@ msgstr ""
 msgid "Container name"
 msgstr "Nome do contentor"
 
-#: src/ImageRunModal.jsx:828 src/Images.jsx:161 src/Containers.jsx:528
-msgid "Details"
-msgstr "Detalhes"
-
 #: src/ImageRunModal.jsx:833
 #, fuzzy
 #| msgid "Owner"
@@ -637,10 +1122,6 @@ msgstr "Suporte para pontos de controlo e restauro"
 msgid "Ports under 1024 can be mapped"
 msgstr ""
 
-#: src/ImageRunModal.jsx:855 src/app.jsx:690
-msgid "User"
-msgstr "Utilizador"
-
 #: src/ImageRunModal.jsx:858
 msgid "Ideal for development"
 msgstr ""
@@ -648,10 +1129,6 @@ msgstr ""
 #: src/ImageRunModal.jsx:861
 msgid "Restricted by user account permissions"
 msgstr ""
-
-#: src/ImageRunModal.jsx:881 src/Images.jsx:189 src/ContainerDetails.jsx:39
-msgid "Image"
-msgstr "Imagem"
 
 #: src/ImageRunModal.jsx:883
 msgid "Image selection help"
@@ -796,10 +1273,6 @@ msgstr "Diminuir o número máximo de tentativas"
 msgid "Increase maximum retries"
 msgstr ""
 
-#: src/ImageRunModal.jsx:1043 src/Containers.jsx:535
-msgid "Integration"
-msgstr ""
-
 #: src/ImageRunModal.jsx:1068
 msgid "No environment variables specified"
 msgstr ""
@@ -815,14 +1288,6 @@ msgstr "Adicionar variável"
 #: src/ImageRunModal.jsx:1076
 msgid ""
 "Paste one or more lines of key=value pairs into any field for bulk import"
-msgstr ""
-
-#: src/ImageRunModal.jsx:1084 src/Containers.jsx:572
-msgid "Health check"
-msgstr ""
-
-#: src/ImageRunModal.jsx:1092 src/ContainerHealthLogs.jsx:54
-msgid "Interval"
 msgstr ""
 
 #: src/ImageRunModal.jsx:1094
@@ -846,10 +1311,6 @@ msgstr ""
 msgid "seconds"
 msgstr ""
 
-#: src/ImageRunModal.jsx:1115 src/ContainerHealthLogs.jsx:66
-msgid "Timeout"
-msgstr ""
-
 #: src/ImageRunModal.jsx:1117
 msgid "Health check timeout help"
 msgstr ""
@@ -867,12 +1328,6 @@ msgstr "Diminuir o tempo limite"
 #: src/ImageRunModal.jsx:1131
 msgid "Increase timeout"
 msgstr ""
-
-#: src/ImageRunModal.jsx:1138 src/ContainerHealthLogs.jsx:62
-#, fuzzy
-#| msgid "Start podman"
-msgid "Start period"
-msgstr "Iniciar Podman"
 
 #: src/ImageRunModal.jsx:1140
 msgid "Health check start period help"
@@ -892,10 +1347,6 @@ msgstr "Diminuir o período de início"
 msgid "Increase start period"
 msgstr "Iniciar Podman"
 
-#: src/ImageRunModal.jsx:1161 src/ContainerHealthLogs.jsx:58
-msgid "Retries"
-msgstr ""
-
 #: src/ImageRunModal.jsx:1163
 msgid "Health check retries help"
 msgstr ""
@@ -914,12 +1365,6 @@ msgstr "Diminuir as tentativas"
 msgid "Increase retries"
 msgstr ""
 
-#: src/ImageRunModal.jsx:1181 src/ContainerHealthLogs.jsx:70
-#, fuzzy
-#| msgid "Checkpoint"
-msgid "When unhealthy"
-msgstr "Posto de controlo"
-
 #: src/ImageRunModal.jsx:1183
 msgid "Health failure check action help"
 msgstr ""
@@ -932,183 +1377,147 @@ msgstr "Ação a tomar quando o contentor transita para um estado não saudável
 msgid "Create container in $0"
 msgstr "Criar contentor em $0"
 
-#: src/ImageRunModal.jsx:1219 src/Images.jsx:439 src/Images.jsx:448
-#: src/Containers.jsx:917
-msgid "Create container"
-msgstr "Criar contentor"
-
 #: src/ImageRunModal.jsx:1226
 msgid "Create and run"
 msgstr "Criar e executar"
 
-#: src/Volume.jsx:26
-msgid "Container path must not be empty"
-msgstr "O caminho do contentor não pode estar vazio"
+#: src/ContainerIntegration.jsx:83
+#, fuzzy
+#| msgid "ReadWrite"
+msgid "Read-write access"
+msgstr "Ler Gravar"
 
-#: src/Volume.jsx:39
-msgid "Host path"
-msgstr "Caminho do anfitrião"
-
-#: src/Volume.jsx:53
-msgid "Container path"
-msgstr "Caminho de contentor"
-
-#: src/Volume.jsx:67
-msgid "Mode"
+#: src/ContainerIntegration.jsx:84
+msgid "Read-only access"
 msgstr ""
 
-#: src/Volume.jsx:69
-msgid "Writable"
-msgstr ""
-
-#: src/Volume.jsx:74
+#: src/ContainerIntegration.jsx:124
 #, fuzzy
-#| msgid "No SELinux label"
-msgid "SELinux"
-msgstr "Sem rótulo SELinux"
+#| msgid "No images"
+msgid "Show less"
+msgstr "Sem imagens"
 
-#: src/Volume.jsx:78
+#: src/ContainerIntegration.jsx:124 src/PruneUnusedImagesModal.jsx:55
 #, fuzzy
-#| msgid "No SELinux label"
-msgid "No label"
-msgstr "Sem rótulo SELinux"
+#| msgid "No images"
+msgid "Show more"
+msgstr "Sem imagens"
 
-#: src/Volume.jsx:79
-msgid "Shared"
-msgstr "Partilhado"
+#: src/ImageUsedBy.jsx:17
+msgid "No containers are using this image"
+msgstr "Nenhum ''container'' está a utilizar esta imagem"
 
-#: src/Volume.jsx:80
-msgid "Private"
-msgstr "Privado"
+#: src/ContainerLogs.jsx:46
+msgid "Loading logs..."
+msgstr "A carregar os 'logs'..."
 
-#: src/PruneUnusedContainersModal.jsx:35 src/app.jsx:51 src/app.jsx:677
-#: src/Images.jsx:145 src/Containers.jsx:503
-msgid "system"
-msgstr "sistema"
-
-#: src/PruneUnusedContainersModal.jsx:35 src/Images.jsx:145
-#: src/Containers.jsx:503
+#: src/ImageDeleteModal.jsx:53
 #, fuzzy
-#| msgid "user"
-msgid "user:"
-msgstr "utilizador"
+#| msgid "Failed to force remove container $0"
+msgid "Failed to force remove image $0"
+msgstr "Não foi possível forçar a remoção do 'container' $"
 
-#: src/PruneUnusedContainersModal.jsx:61
+#: src/ImageDeleteModal.jsx:65
+#, fuzzy
+#| msgid "Hide intermediate images"
+msgid "intermediate image"
+msgstr "Ocultar imagens intermediárias"
+
+#: src/ImageDeleteModal.jsx:79
 #, fuzzy
 #| msgid "Failed to remove container $0"
-msgid "Failed to prune unused containers"
+msgid "Failed to remove image $0"
 msgstr "Não foi possível remover o 'container' $0"
 
-#: src/PruneUnusedContainersModal.jsx:94 src/Containers.jsx:330
+#: src/ImageDeleteModal.jsx:85
+#, fuzzy
+#| msgid "Hide intermediate images"
+msgid "intermediate"
+msgstr "Ocultar imagens intermediárias"
+
+#: src/ImageDeleteModal.jsx:98
+msgid "Delete $0 image?"
+msgstr "Eliminar $0 imagem?"
+
+#: src/ImageDeleteModal.jsx:103
+msgid "Multiple tags exist for this image. Select the tagged images to delete."
+msgstr ""
+"Existem várias etiquetas para esta imagem. Selecione as imagens marcadas com "
+"etiqueta para excluir."
+
+#: src/ImageDeleteModal.jsx:124
+msgid "Delete image"
+msgstr "Eliminar imagem"
+
+#: src/ImageDeleteModal.jsx:124
+msgid "Delete tagged images"
+msgstr "Eliminar imagens marcadas"
+
+#: src/ContainerDeleteModal.jsx:26
+msgid "Failed to remove container $0"
+msgstr "Não foi possível remover o 'container' $0"
+
+#: src/ContainerDeleteModal.jsx:40
+msgid "Deleting a container will erase all data in it."
+msgstr "A eliminação de um contentor irá apagar todos os dados nele contidos."
+
+#: src/ContainerDetails.jsx:16
+#, fuzzy
+#| msgid "Up since $0"
+msgid "Up since:"
+msgstr "Até $0"
+
+#: src/ContainerDetails.jsx:35 src/Images.jsx:192
+msgid "ID"
+msgstr "Id."
+
+#: src/ContainerDetails.jsx:50
+msgid "systemd service"
+msgstr ""
+
+#: src/ContainerDetails.jsx:54
+msgid "View $0"
+msgstr ""
+
+#: src/ContainerDetails.jsx:68
+msgid "Gateway"
+msgstr "\"Gateway\""
+
+#: src/ContainerDetails.jsx:72
+msgid "MAC address"
+msgstr "Endereço MAC"
+
+#: src/ContainerDetails.jsx:90
+#, fuzzy
+#| msgid "Checkpoint"
+msgid "Latest checkpoint"
+msgstr "Posto de controlo"
+
+#: src/PruneUnusedImagesModal.jsx:38
+msgid "Delete unused system images:"
+msgstr "Eliminar imagens de sistema não utilizadas:"
+
+#: src/PruneUnusedImagesModal.jsx:39
+msgid "Delete unused images of user $0:"
+msgstr "Eliminar imagens inutilizadas do utilizador $0:"
+
+#: src/PruneUnusedImagesModal.jsx:74
+#, fuzzy
+#| msgid "Failed to remove container $0"
+msgid "Failed to prune unused images"
+msgstr "Não foi possível remover o 'container' $0"
+
+#: src/PruneUnusedImagesModal.jsx:91 src/Images.jsx:385
 #, fuzzy
 #| msgid "Get new image"
-msgid "Prune unused containers"
+msgid "Prune unused images"
 msgstr "Obter nova imagem"
 
-#: src/PruneUnusedContainersModal.jsx:96
+#: src/PruneUnusedImagesModal.jsx:107 src/PruneUnusedImagesModal.jsx:111
 #, fuzzy
-#| msgid "Images and running containers"
-msgid "Removes selected non-running containers"
-msgstr "Imagens e ''containers'' em execução"
-
-#: src/PruneUnusedContainersModal.jsx:106
-#: src/PruneUnusedContainersModal.jsx:110
-#, fuzzy
-#| msgid "No running containers"
-msgid "Pruning containers"
-msgstr "Sem ''containers'' em execução"
-
-#: src/ContainerHealthLogs.jsx:25
-msgid "$0 second"
-msgid_plural "$0 seconds"
-msgstr[0] "$0 segundo"
-msgstr[1] "$0 segundos"
-
-#: src/ContainerHealthLogs.jsx:46
-#, fuzzy
-#| msgid "State"
-msgid "Status"
-msgstr "Estado"
-
-#: src/ContainerHealthLogs.jsx:74
-msgid "Failing streak"
-msgstr ""
-
-#: src/ContainerHealthLogs.jsx:84
-#, fuzzy
-#| msgid "Failed to checkpoint container $0"
-msgid "Failed to run health check on container $0"
-msgstr "Falha ao verificar o ''container'' $0"
-
-#: src/ContainerHealthLogs.jsx:88
-msgid "Run health check"
-msgstr ""
-
-#: src/ContainerHealthLogs.jsx:92 src/Containers.jsx:540
-msgid "Logs"
-msgstr "\"Logs\""
-
-#: src/ContainerHealthLogs.jsx:95
-msgid "Last 5 runs"
-msgstr ""
-
-#: src/ContainerHealthLogs.jsx:95
-#, fuzzy
-#| msgid "Start"
-msgid "Started at"
-msgstr "Iniciar"
-
-#: src/ContainerHealthLogs.jsx:105
-msgid "Passed health run"
-msgstr ""
-
-#: src/ContainerHealthLogs.jsx:105
-msgid "Failed health run"
-msgstr "Falha no teste de saúde"
-
-#: src/ContainerRestoreModal.jsx:36
-msgid "Failed to restore container $0"
-msgstr "Não foi possível restaurar o 'container' $0"
-
-#: src/ContainerRestoreModal.jsx:49
-msgid "Restore container $0"
-msgstr "Restaurar o 'container' $0"
-
-#: src/ContainerRestoreModal.jsx:52 src/ContainerCheckpointModal.jsx:49
-msgid "Keep all temporary checkpoint files"
-msgstr "Manter todos os ficheiros de controlo temporários"
-
-#: src/ContainerRestoreModal.jsx:54
-msgid "Restore with established TCP connections"
-msgstr "Restaurar com ligações TCP estabelecidas"
-
-#: src/ContainerRestoreModal.jsx:57
-msgid "Ignore IP address if set statically"
-msgstr "Ignorar o endereço IP, se definido estaticamente"
-
-#: src/ContainerRestoreModal.jsx:60
-msgid "Ignore MAC address if set statically"
-msgstr "Ignorar o endereço MAC, se definido estaticamente"
-
-#: src/ContainerRestoreModal.jsx:69 src/Containers.jsx:266
-msgid "Restore"
-msgstr "Restaurar"
-
-#: src/app.jsx:51
-#, fuzzy
-#| msgid "user"
-msgid "user"
-msgstr "utilizador"
-
-#: src/app.jsx:842
-#, fuzzy
-#| msgid "Podman service is not active"
-msgid "Podman service failed"
-msgstr "O serviço Podman não está ativo"
-
-#: src/app.jsx:846
-msgid "Troubleshoot"
-msgstr "Resolução de problemas"
+#| msgid "Run image"
+msgid "Pruning images"
+msgstr "Executar Imagem"
 
 #: src/Images.jsx:60
 msgid "Failed to download image $0:$1"
@@ -1130,10 +1539,6 @@ msgstr[1] "$0 contentores"
 msgid "History"
 msgstr ""
 
-#: src/Images.jsx:192 src/ContainerDetails.jsx:35
-msgid "ID"
-msgstr "Id."
-
 #: src/Images.jsx:193
 msgid "Disk space"
 msgstr "Espaço do disco"
@@ -1141,10 +1546,6 @@ msgstr "Espaço do disco"
 #: src/Images.jsx:196
 msgid "No images"
 msgstr "Sem imagens"
-
-#: src/Images.jsx:198 src/Containers.jsx:771 src/ImageUsedBy.jsx:15
-msgid "Loading..."
-msgstr "A carregar..."
 
 #: src/Images.jsx:200
 msgid "No images that match the current filter"
@@ -1205,350 +1606,6 @@ msgstr "Eliminar imagem"
 #| msgid "Pulling"
 msgid "Pull"
 msgstr "Submissão"
-
-#: src/ContainerTerminal.jsx:250
-msgid "Container is not running"
-msgstr "O contentor não está a funcionar"
-
-#: src/ContainerTerminal.jsx:254
-msgid "Error occurred while connecting console"
-msgstr "Ocorreu um erro ao ligar o terminal"
-
-#: src/ContainerCheckpointModal.jsx:33
-msgid "Failed to checkpoint container $0"
-msgstr "Falha ao verificar o contentor $0"
-
-#: src/ContainerCheckpointModal.jsx:46
-msgid "Checkpoint container $0"
-msgstr "Verificar contentor $0"
-
-#: src/ContainerCheckpointModal.jsx:51
-msgid "Leave running after writing checkpoint to disk"
-msgstr "Deixar em execução após a escrita do ponto de controlo para disco"
-
-#: src/ContainerCheckpointModal.jsx:54
-msgid "Support preserving established TCP connections"
-msgstr "Suportar preservação das ligações TCP estabelecidas"
-
-#: src/ContainerCheckpointModal.jsx:63 src/Containers.jsx:245
-msgid "Checkpoint"
-msgstr "Ponto de controlo"
-
-#: src/ContainerHeader.tsx:46
-msgid "Type to filter…"
-msgstr "Digite para filtrar…"
-
-#: src/ImageHistory.jsx:34
-msgid "Created by"
-msgstr "Criado por"
-
-#: src/ImageHistory.jsx:34
-msgid "Size"
-msgstr "Tamanho"
-
-#: src/ImageHistory.jsx:34
-msgid "Comments"
-msgstr "Comentários"
-
-#: src/ImageHistory.jsx:60
-#, fuzzy
-#| msgid "Failed to download image $0:$1"
-msgid "Unable to load image history"
-msgstr "Não foi possível transferir a imagem $0:$1"
-
-#: src/ImageHistory.jsx:60 src/ContainerIntegration.jsx:135
-#, fuzzy
-#| msgid "Loading logs..."
-msgid "Loading details..."
-msgstr "A carregar os 'logs'..."
-
-#: src/Containers.jsx:62
-msgid "Failed to force remove container $0"
-msgstr "Não foi possível forçar a remoção do 'container' $"
-
-#: src/Containers.jsx:72
-msgid "Deleting a running container will erase all data in it."
-msgstr ""
-"A eliminação de um contentor em execução irá apagar todos os dados nele "
-"contidos."
-
-#: src/Containers.jsx:87
-msgid "Failed to stop container $0"
-msgstr "Não foi possível para o 'container' $0"
-
-#: src/Containers.jsx:96
-#, fuzzy
-#| msgid "Failed to stop pod $0"
-msgid "Failed to stop quadlet $0"
-msgstr "Falha ao parar o 'pod' $0"
-
-#: src/Containers.jsx:105
-#, fuzzy
-#| msgid "Failed to start pod $0"
-msgid "Failed to start quadlet $0"
-msgstr "Falha ao iniciar o \"pod\" $0"
-
-#: src/Containers.jsx:111
-msgid "Failed to start container $0"
-msgstr "Não foi possível iniciar o \"container\" $0"
-
-#: src/Containers.jsx:120
-#, fuzzy
-#| msgid "Failed to remove container $0"
-msgid "Failed to resume container $0"
-msgstr "Não foi possível remover o 'container' $0"
-
-#: src/Containers.jsx:128
-#, fuzzy
-#| msgid "Failed to start container $0"
-msgid "Failed to pause container $0"
-msgstr "Não foi possível iniciar o \"container\" $0"
-
-#: src/Containers.jsx:146
-msgid "Failed to restart container $0"
-msgstr "Não foi possível reiniciar o 'container' $0"
-
-#: src/Containers.jsx:154
-#, fuzzy
-#| msgid "Failed to restart pod $0"
-msgid "Failed to restart quadlet $0"
-msgstr "Não foi possível reiniciar o 'pod' $0"
-
-#: src/Containers.jsx:217 src/PodActions.jsx:160
-msgid "Force restart"
-msgstr "Forçar Reiniciar"
-
-#: src/Containers.jsx:225 src/PodActions.jsx:199
-msgid "Pause"
-msgstr "Pausar"
-
-#: src/Containers.jsx:232 src/PodActions.jsx:184
-msgid "Resume"
-msgstr "Retomar"
-
-#: src/Containers.jsx:255 src/PodActions.jsx:169
-msgid "Start"
-msgstr "Iniciar"
-
-#: src/Containers.jsx:312
-msgid "Healthy"
-msgstr ""
-
-#: src/Containers.jsx:314
-msgid "Unhealthy"
-msgstr ""
-
-#: src/Containers.jsx:316
-msgid "Checking health"
-msgstr "Verificação de saúde"
-
-#: src/Containers.jsx:345
-#, fuzzy
-#| msgid "not available"
-msgid "Terminal not available"
-msgstr "indisponível"
-
-#: src/Containers.jsx:345
-msgid "This browser does not support WebGL2."
-msgstr ""
-
-#: src/Containers.jsx:350
-msgid "View $0 logs"
-msgstr ""
-
-#: src/Containers.jsx:440 src/Containers.jsx:441
-msgid "not available"
-msgstr "indisponível"
-
-#: src/Containers.jsx:440 src/Containers.jsx:441
-msgid "n/a"
-msgstr "n/d"
-
-#: src/Containers.jsx:461
-msgid "$0% of $1 limit"
-msgstr "$0% de $1 limite"
-
-#: src/Containers.jsx:477 src/Containers.jsx:1027
-msgid "service"
-msgstr ""
-
-#: src/Containers.jsx:554
-msgid "Console"
-msgstr "Terminal"
-
-#: src/Containers.jsx:636 src/Containers.jsx:639 src/Containers.jsx:757
-msgid "CPU"
-msgstr "CPU"
-
-#: src/Containers.jsx:643 src/Containers.jsx:646 src/Containers.jsx:758
-msgid "Memory"
-msgstr "Memória"
-
-#: src/Containers.jsx:654
-msgid "Click to see published ports"
-msgstr "Clique para ver as portas publicadas"
-
-#: src/Containers.jsx:663
-#, fuzzy
-#| msgid "Ports"
-msgid "ports"
-msgstr "Portas"
-
-#: src/Containers.jsx:669
-msgid "Click to see volumes"
-msgstr "Clique para ver os volumes"
-
-#: src/Containers.jsx:678
-#, fuzzy
-#| msgid "Volumes"
-msgid "volumes"
-msgstr "Volumes"
-
-#: src/Containers.jsx:755
-msgid "Container"
-msgstr "Contentor"
-
-#: src/Containers.jsx:759 src/ContainerDetails.jsx:86
-msgid "State"
-msgstr "Estado"
-
-#: src/Containers.jsx:760
-msgid "Actions"
-msgstr "Ações"
-
-#: src/Containers.jsx:768
-msgid "No containers"
-msgstr "Sem ''containers''"
-
-#: src/Containers.jsx:769
-msgid "No containers in this pod"
-msgstr "Nenhum ''container'' neste \"pod\""
-
-#: src/Containers.jsx:773
-msgid "No containers that match the current filter"
-msgstr "Nenhum ''container'' corresponde ao filtro atual"
-
-#: src/Containers.jsx:775
-msgid "No running containers"
-msgstr "Sem ''containers'' em execução"
-
-#: src/Containers.jsx:896
-msgid "Show"
-msgstr "Mostrar"
-
-#: src/Containers.jsx:901
-msgid "Only running"
-msgstr "Apenas a executar"
-
-#: src/Containers.jsx:954 src/Containers.jsx:960 src/Containers.jsx:995
-msgid "Containers"
-msgstr "Contentores"
-
-#: src/Containers.jsx:1006
-msgid "Create container in pod"
-msgstr "Criar contentor no pod"
-
-#: src/Containers.jsx:1026
-#, fuzzy
-#| msgid "podman"
-msgid "pod"
-msgstr "podman"
-
-#: src/ImageUsedBy.jsx:17
-msgid "No containers are using this image"
-msgstr "Nenhum ''container'' está a utilizar esta imagem"
-
-#: src/ContainerDetails.jsx:16
-#, fuzzy
-#| msgid "Up since $0"
-msgid "Up since:"
-msgstr "Até $0"
-
-#: src/ContainerDetails.jsx:50
-msgid "systemd service"
-msgstr ""
-
-#: src/ContainerDetails.jsx:54
-msgid "View $0"
-msgstr ""
-
-#: src/ContainerDetails.jsx:68
-msgid "Gateway"
-msgstr "\"Gateway\""
-
-#: src/ContainerDetails.jsx:72
-msgid "MAC address"
-msgstr "Endereço MAC"
-
-#: src/ContainerDetails.jsx:90
-#, fuzzy
-#| msgid "Checkpoint"
-msgid "Latest checkpoint"
-msgstr "Posto de controlo"
-
-#: src/PodActions.jsx:48
-#, fuzzy
-#| msgid "Force delete"
-msgid "Force delete pod $0?"
-msgstr "Forçar Eliminar"
-
-#: src/PodActions.jsx:49
-msgid "Delete pod $0?"
-msgstr "Eliminar cápsula $0?"
-
-#: src/PodActions.jsx:53
-#, fuzzy
-#| msgid "An error occured"
-msgid "An error occurred"
-msgstr "Ocorreu um erro"
-
-#: src/PodActions.jsx:55
-msgid "Empty pod $0 will be permanently removed."
-msgstr "A cápsula vazia $0 será eliminada permanentemente."
-
-#: src/PodActions.jsx:59
-msgid "Deleting this pod will remove the following containers:"
-msgstr "A eliminação deste pod removerá os seguintes contentores:"
-
-#: src/PodActions.jsx:68 src/ForceRemoveModal.jsx:32
-msgid "Force delete"
-msgstr "Forçar Eliminar"
-
-#: src/PodActions.jsx:85 src/PodActions.jsx:91
-msgid "Failed to start pod $0"
-msgstr "Falha ao iniciar o \"pod\" $0"
-
-#: src/PodActions.jsx:100 src/PodActions.jsx:107
-msgid "Failed to stop pod $0"
-msgstr "Falha ao parar o 'pod' $0"
-
-#: src/PodActions.jsx:117 src/PodActions.jsx:124
-msgid "Failed to restart pod $0"
-msgstr "Não foi possível reiniciar o 'pod' $0"
-
-#: src/PodActions.jsx:180
-msgid "Failed to resume pod $0"
-msgstr "Falha ao retomar o 'pod' $0"
-
-#: src/PodActions.jsx:195
-msgid "Failed to pause pod $0"
-msgstr "Falha ao pausar o 'pod' $0"
-
-#: src/ContainerIntegration.jsx:83
-#, fuzzy
-#| msgid "ReadWrite"
-msgid "Read-write access"
-msgstr "Ler Gravar"
-
-#: src/ContainerIntegration.jsx:84
-msgid "Read-only access"
-msgstr ""
-
-#: src/ContainerIntegration.jsx:124
-#, fuzzy
-#| msgid "No images"
-msgid "Show less"
-msgstr "Sem imagens"
 
 #: src/manifest.json:0
 msgid "Podman containers"
