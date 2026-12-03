@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 19:53+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -38,7 +38,7 @@ msgstr ""
 msgid "Support preserving established TCP connections"
 msgstr ""
 
-#: src/ContainerCheckpointModal.jsx:63 src/Containers.jsx:245
+#: src/ContainerCheckpointModal.jsx:63 src/Containers.jsx:246
 msgid "Checkpoint"
 msgstr ""
 
@@ -52,12 +52,12 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:503 src/app.jsx:51
+#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
 #: src/app.jsx:677 src/Images.jsx:145
 msgid "system"
 msgstr ""
 
-#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:503
+#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519
 #: src/Images.jsx:145
 msgid "user:"
 msgstr ""
@@ -76,13 +76,14 @@ msgstr ""
 msgid "Created"
 msgstr ""
 
-#: src/PruneUnusedContainersModal.jsx:75 src/Containers.jsx:756
-#: src/ImageSearchModal.jsx:147 src/ContainerHeader.tsx:32
-#: src/PodCreateModal.jsx:171 src/ImageRunModal.jsx:831 src/Images.jsx:190
+#: src/PruneUnusedContainersModal.jsx:75 src/Containers.jsx:772
+#: src/AutoUpdateModal.jsx:121 src/ImageSearchModal.jsx:147
+#: src/ContainerHeader.tsx:32 src/PodCreateModal.jsx:171
+#: src/ImageRunModal.jsx:831 src/Images.jsx:190
 msgid "Owner"
 msgstr ""
 
-#: src/PruneUnusedContainersModal.jsx:94 src/Containers.jsx:330
+#: src/PruneUnusedContainersModal.jsx:94 src/Containers.jsx:341
 msgid "Prune unused containers"
 msgstr ""
 
@@ -99,242 +100,246 @@ msgstr ""
 msgid "Prune"
 msgstr ""
 
-#: src/Containers.jsx:62
+#: src/Containers.jsx:63
 msgid "Failed to force remove container $0"
 msgstr ""
 
-#: src/Containers.jsx:72
+#: src/Containers.jsx:73
 msgid "Deleting a running container will erase all data in it."
 msgstr ""
 
-#: src/Containers.jsx:87
+#: src/Containers.jsx:88
 msgid "Failed to stop container $0"
 msgstr ""
 
-#: src/Containers.jsx:96
+#: src/Containers.jsx:97
 msgid "Failed to stop quadlet $0"
 msgstr ""
 
-#: src/Containers.jsx:105
+#: src/Containers.jsx:106
 msgid "Failed to start quadlet $0"
 msgstr ""
 
-#: src/Containers.jsx:111
+#: src/Containers.jsx:112
 msgid "Failed to start container $0"
 msgstr ""
 
-#: src/Containers.jsx:120
+#: src/Containers.jsx:121
 msgid "Failed to resume container $0"
 msgstr ""
 
-#: src/Containers.jsx:128
+#: src/Containers.jsx:129
 msgid "Failed to pause container $0"
 msgstr ""
 
-#: src/Containers.jsx:146
+#: src/Containers.jsx:147
 msgid "Failed to restart container $0"
 msgstr ""
 
-#: src/Containers.jsx:154
+#: src/Containers.jsx:155
 msgid "Failed to restart quadlet $0"
 msgstr ""
 
-#: src/Containers.jsx:182 src/ContainerRenameModal.jsx:95
+#: src/Containers.jsx:183 src/ContainerRenameModal.jsx:95
 msgid "Rename"
 msgstr ""
 
-#: src/Containers.jsx:194 src/Containers.jsx:205 src/ContainerHealthLogs.jsx:31
+#: src/Containers.jsx:195 src/Containers.jsx:206 src/ContainerHealthLogs.jsx:31
 #: src/PodActions.jsx:137 src/ImageRunModal.jsx:64
 msgid "Stop"
 msgstr ""
 
-#: src/Containers.jsx:198 src/Containers.jsx:213 src/ContainerHealthLogs.jsx:30
+#: src/Containers.jsx:199 src/Containers.jsx:214 src/ContainerHealthLogs.jsx:30
 #: src/util.tsx:41 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
 msgid "Restart"
 msgstr ""
 
-#: src/Containers.jsx:209 src/ContainerHealthLogs.jsx:32 src/PodActions.jsx:145
+#: src/Containers.jsx:210 src/ContainerHealthLogs.jsx:32 src/PodActions.jsx:145
 #: src/ImageRunModal.jsx:65
 msgid "Force stop"
 msgstr ""
 
-#: src/Containers.jsx:217 src/PodActions.jsx:160
+#: src/Containers.jsx:218 src/PodActions.jsx:160
 msgid "Force restart"
 msgstr ""
 
-#: src/Containers.jsx:225 src/PodActions.jsx:199
+#: src/Containers.jsx:226 src/PodActions.jsx:199
 msgid "Pause"
 msgstr ""
 
-#: src/Containers.jsx:232 src/PodActions.jsx:184
+#: src/Containers.jsx:233 src/PodActions.jsx:184
 msgid "Resume"
 msgstr ""
 
-#: src/Containers.jsx:255 src/PodActions.jsx:169
+#: src/Containers.jsx:256 src/PodActions.jsx:169
 msgid "Start"
 msgstr ""
 
-#: src/Containers.jsx:266 src/ContainerRestoreModal.jsx:69
+#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:69
 msgid "Restore"
 msgstr ""
 
-#: src/Containers.jsx:281 src/ContainerCommitModal.jsx:154
+#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:154
 msgid "Commit"
 msgstr ""
 
-#: src/Containers.jsx:290 src/PodActions.jsx:68 src/PodActions.jsx:215
+#: src/Containers.jsx:291 src/PodActions.jsx:68 src/PodActions.jsx:215
 #: src/ContainerDeleteModal.jsx:43 src/Images.jsx:459
 msgid "Delete"
 msgstr ""
 
-#: src/Containers.jsx:312
+#: src/Containers.jsx:313
 msgid "Healthy"
 msgstr ""
 
-#: src/Containers.jsx:314
+#: src/Containers.jsx:315
 msgid "Unhealthy"
 msgstr ""
 
-#: src/Containers.jsx:316
+#: src/Containers.jsx:317
 msgid "Checking health"
 msgstr ""
 
-#: src/Containers.jsx:345
+#: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
+msgid "Auto update"
+msgstr ""
+
+#: src/Containers.jsx:356
 msgid "Terminal not available"
 msgstr ""
 
-#: src/Containers.jsx:345
+#: src/Containers.jsx:356
 msgid "This browser does not support WebGL2."
 msgstr ""
 
-#: src/Containers.jsx:350
+#: src/Containers.jsx:361
 msgid "View $0 logs"
 msgstr ""
 
-#: src/Containers.jsx:440 src/Containers.jsx:441
+#: src/Containers.jsx:456 src/Containers.jsx:457
 msgid "not available"
 msgstr ""
 
-#: src/Containers.jsx:440 src/Containers.jsx:441
+#: src/Containers.jsx:456 src/Containers.jsx:457
 msgid "n/a"
 msgstr ""
 
 #
-#: src/Containers.jsx:461
+#: src/Containers.jsx:477
 msgid "$0% of $1 limit"
 msgstr ""
 
-#: src/Containers.jsx:477 src/Containers.jsx:1027
+#: src/Containers.jsx:493 src/Containers.jsx:1051
 msgid "service"
 msgstr ""
 
-#: src/Containers.jsx:528 src/ImageRunModal.jsx:828 src/Images.jsx:161
+#: src/Containers.jsx:544 src/ImageRunModal.jsx:828 src/Images.jsx:161
 msgid "Details"
 msgstr ""
 
-#: src/Containers.jsx:535 src/ImageRunModal.jsx:1043
+#: src/Containers.jsx:551 src/ImageRunModal.jsx:1043
 msgid "Integration"
 msgstr ""
 
-#: src/Containers.jsx:540 src/ContainerHealthLogs.jsx:92
+#: src/Containers.jsx:556 src/ContainerHealthLogs.jsx:92
 msgid "Logs"
 msgstr ""
 
-#: src/Containers.jsx:554
+#: src/Containers.jsx:570
 msgid "Console"
 msgstr ""
 
-#: src/Containers.jsx:572 src/ImageRunModal.jsx:1084
+#: src/Containers.jsx:588 src/ImageRunModal.jsx:1084
 msgid "Health check"
 msgstr ""
 
-#: src/Containers.jsx:636 src/Containers.jsx:639 src/Containers.jsx:757
+#: src/Containers.jsx:652 src/Containers.jsx:655 src/Containers.jsx:773
 msgid "CPU"
 msgstr ""
 
-#: src/Containers.jsx:643 src/Containers.jsx:646 src/Containers.jsx:758
+#: src/Containers.jsx:659 src/Containers.jsx:662 src/Containers.jsx:774
 msgid "Memory"
 msgstr ""
 
-#: src/Containers.jsx:654
+#: src/Containers.jsx:670
 msgid "Click to see published ports"
 msgstr ""
 
-#: src/Containers.jsx:663
+#: src/Containers.jsx:679
 msgid "ports"
 msgstr ""
 
-#: src/Containers.jsx:669
+#: src/Containers.jsx:685
 msgid "Click to see volumes"
 msgstr ""
 
-#: src/Containers.jsx:678
+#: src/Containers.jsx:694
 msgid "volumes"
 msgstr ""
 
-#: src/Containers.jsx:755
+#: src/Containers.jsx:771 src/AutoUpdateModal.jsx:105
 msgid "Container"
 msgstr ""
 
-#: src/Containers.jsx:759 src/ContainerDetails.jsx:86
+#: src/Containers.jsx:775 src/ContainerDetails.jsx:86
 msgid "State"
 msgstr ""
 
-#: src/Containers.jsx:760
+#: src/Containers.jsx:776
 msgid "Actions"
 msgstr ""
 
-#: src/Containers.jsx:768
+#: src/Containers.jsx:784
 msgid "No containers"
 msgstr ""
 
-#: src/Containers.jsx:769
+#: src/Containers.jsx:785
 msgid "No containers in this pod"
 msgstr ""
 
-#: src/Containers.jsx:771 src/ImageUsedBy.jsx:15 src/Images.jsx:198
+#: src/Containers.jsx:787 src/ImageUsedBy.jsx:15 src/Images.jsx:198
 msgid "Loading..."
 msgstr ""
 
-#: src/Containers.jsx:773
+#: src/Containers.jsx:789
 msgid "No containers that match the current filter"
 msgstr ""
 
-#: src/Containers.jsx:775
+#: src/Containers.jsx:791
 msgid "No running containers"
 msgstr ""
 
-#: src/Containers.jsx:896
+#: src/Containers.jsx:920
 msgid "Show"
 msgstr ""
 
-#: src/Containers.jsx:900 src/ContainerHeader.tsx:39 src/ImageRunModal.jsx:769
+#: src/Containers.jsx:924 src/ContainerHeader.tsx:39 src/ImageRunModal.jsx:769
 #: src/ImageDeleteModal.jsx:105
 msgid "All"
 msgstr ""
 
-#: src/Containers.jsx:901
+#: src/Containers.jsx:925
 msgid "Only running"
 msgstr ""
 
-#: src/Containers.jsx:909 src/PodCreateModal.jsx:212
+#: src/Containers.jsx:933 src/PodCreateModal.jsx:212
 msgid "Create pod"
 msgstr ""
 
-#: src/Containers.jsx:917 src/ImageRunModal.jsx:1219 src/Images.jsx:439
+#: src/Containers.jsx:941 src/ImageRunModal.jsx:1219 src/Images.jsx:439
 #: src/Images.jsx:448
 msgid "Create container"
 msgstr ""
 
-#: src/Containers.jsx:954 src/Containers.jsx:960 src/Containers.jsx:995
+#: src/Containers.jsx:978 src/Containers.jsx:984 src/Containers.jsx:1019
 msgid "Containers"
 msgstr ""
 
-#: src/Containers.jsx:1006
+#: src/Containers.jsx:1030
 msgid "Create container in pod"
 msgstr ""
 
-#: src/Containers.jsx:1026
+#: src/Containers.jsx:1050
 msgid "pod"
 msgstr ""
 
@@ -408,7 +413,7 @@ msgstr[1] ""
 msgid "No action"
 msgstr ""
 
-#: src/ContainerHealthLogs.jsx:46
+#: src/ContainerHealthLogs.jsx:46 src/AutoUpdateModal.jsx:107
 msgid "Status"
 msgstr ""
 
@@ -464,6 +469,69 @@ msgstr ""
 
 #: src/ContainerHealthLogs.jsx:105
 msgid "Failed health run"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:26
+msgid "Failed"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:27
+msgid "Rolled back"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:28
+msgid "Updated"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:29
+msgid "Update available"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:30
+msgid "Up to date"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
+#: src/ContainerDetails.jsx:39 src/Images.jsx:189
+msgid "Image"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:119 src/util.tsx:44
+msgid "Error"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:125 src/PodCreateModal.jsx:175
+#: src/ImageRunModal.jsx:838 src/ImageRunModal.jsx:873
+msgid "System"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:125 src/PodCreateModal.jsx:175
+#: src/ImageRunModal.jsx:873
+msgid "User:"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:137
+msgid "Updating..."
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:145
+msgid "No auto-update containers"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:146
+msgid "There are no containers with an auto-update configuration."
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:147
+msgid "Checking for updates..."
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:154
+msgid "Update"
+msgstr ""
+
+#: src/AutoUpdateModal.jsx:160
+msgid "Close"
 msgstr ""
 
 #: src/ContainerTerminal.jsx:250
@@ -657,10 +725,6 @@ msgstr ""
 msgid "Running"
 msgstr ""
 
-#: src/util.tsx:44
-msgid "Error"
-msgstr ""
-
 #: src/Volume.jsx:26
 msgid "Container path must not be empty"
 msgstr ""
@@ -767,15 +831,6 @@ msgstr ""
 
 #: src/PodCreateModal.jsx:156
 msgid "Pod name"
-msgstr ""
-
-#: src/PodCreateModal.jsx:175 src/ImageRunModal.jsx:838
-#: src/ImageRunModal.jsx:873
-msgid "System"
-msgstr ""
-
-#: src/PodCreateModal.jsx:175 src/ImageRunModal.jsx:873
-msgid "User:"
 msgstr ""
 
 #: src/PodCreateModal.jsx:183 src/ImageRunModal.jsx:1046
@@ -958,10 +1013,6 @@ msgstr ""
 
 #: src/ImageRunModal.jsx:861
 msgid "Restricted by user account permissions"
-msgstr ""
-
-#: src/ImageRunModal.jsx:881 src/ContainerDetails.jsx:39 src/Images.jsx:189
-msgid "Image"
 msgstr ""
 
 #: src/ImageRunModal.jsx:883
