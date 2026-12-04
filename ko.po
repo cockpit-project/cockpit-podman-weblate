@@ -486,7 +486,7 @@ msgstr ""
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
-msgstr ""
+msgstr "최신화됩니다"
 
 #: src/AutoUpdateModal.jsx:29
 #, fuzzy
