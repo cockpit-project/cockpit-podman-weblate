@@ -9,8 +9,9 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-03-16 21:58+0000\n"
-"Last-Translator: 김인수 <simmon@nplob.com>\n"
+"PO-Revision-Date: 2026-12-04 20:18+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/ko/>\n"
 "Language: ko\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -477,7 +478,7 @@ msgstr "상태 실행에 실패함"
 
 #: src/AutoUpdateModal.jsx:26
 msgid "Failed"
-msgstr ""
+msgstr "실패"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
