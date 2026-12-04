@@ -10,8 +10,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/ko/>\n"
 "Language: ko\n"
@@ -205,7 +204,7 @@ msgstr "상태 점검 중"
 
 #: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
 msgid "Auto update"
-msgstr ""
+msgstr "자동 최신화"
 
 #: src/Containers.jsx:356
 msgid "Terminal not available"
@@ -478,23 +477,23 @@ msgstr "상태 실행에 실패함"
 
 #: src/AutoUpdateModal.jsx:26
 msgid "Failed"
-msgstr "실패"
+msgstr "실패함"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
-msgstr ""
+msgstr "되돌림"
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
-msgstr "최신화됩니다"
+msgstr "최신화됨"
 
 #: src/AutoUpdateModal.jsx:29
 msgid "Update available"
-msgstr "사용 가능한 최신화"
+msgstr "최신화 가능"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
-msgstr "최신식"
+msgstr "최신의"
 
 #: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
 #: src/ContainerDetails.jsx:39 src/Images.jsx:189
@@ -522,14 +521,12 @@ msgid "Updating..."
 msgstr "적재 중..."
 
 #: src/AutoUpdateModal.jsx:145
-#, fuzzy
-#| msgid "No containers"
 msgid "No auto-update containers"
-msgstr "컨테이너 없음"
+msgstr "자동-최신화 컨테이너 없음"
 
 #: src/AutoUpdateModal.jsx:146
 msgid "There are no containers with an auto-update configuration."
-msgstr ""
+msgstr "자동-최신화 구성을 갖는 컨테이너가 없습니다."
 
 #: src/AutoUpdateModal.jsx:147
 msgid "Checking for updates..."
