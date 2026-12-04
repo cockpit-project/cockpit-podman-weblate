@@ -9,8 +9,9 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-03-25 02:58+0000\n"
-"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 20:18+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Georgian <https://translate.fedoraproject.org/projects/"
 "cockpit/cockpit-podman/ka/>\n"
 "Language: ka\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -478,7 +479,7 @@ msgstr "ჯანმრთელობის შემოწმების შ�
 
 #: src/AutoUpdateModal.jsx:26
 msgid "Failed"
-msgstr ""
+msgstr "ჩავარდა"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
@@ -486,13 +487,11 @@ msgstr ""
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
-msgstr ""
+msgstr "განახლდა"
 
 #: src/AutoUpdateModal.jsx:29
-#, fuzzy
-#| msgid "not available"
 msgid "Update available"
-msgstr "ხელმიუწვდომელია"
+msgstr "ხელმისაწვდომია განახლება"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
@@ -518,10 +517,8 @@ msgid "User:"
 msgstr "მომხმარებელი:"
 
 #: src/AutoUpdateModal.jsx:137
-#, fuzzy
-#| msgid "Loading..."
 msgid "Updating..."
-msgstr "ჩატვირთვა..."
+msgstr "განახლება..."
 
 #: src/AutoUpdateModal.jsx:145
 #, fuzzy
@@ -539,11 +536,11 @@ msgstr ""
 
 #: src/AutoUpdateModal.jsx:154
 msgid "Update"
-msgstr ""
+msgstr "განახლება"
 
 #: src/AutoUpdateModal.jsx:160
 msgid "Close"
-msgstr ""
+msgstr "დახურვა"
 
 #: src/ContainerTerminal.jsx:250
 msgid "Container is not running"
