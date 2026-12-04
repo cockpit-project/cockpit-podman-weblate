@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-05-12 13:59+0000\n"
-"Last-Translator: Freya Gustavsson <freya@venefilyn.se>\n"
+"PO-Revision-Date: 2026-12-04 20:18+0000\n"
+"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/sv/>\n"
 "Language: sv\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -204,7 +204,7 @@ msgstr "Kontrollerar hälsa"
 
 #: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
 msgid "Auto update"
-msgstr ""
+msgstr "Automatisk uppdatering"
 
 #: src/Containers.jsx:356
 msgid "Terminal not available"
@@ -482,7 +482,7 @@ msgstr ""
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
-msgstr ""
+msgstr "Återställd till tidigare version"
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
@@ -496,7 +496,7 @@ msgstr "inte tillgängligt"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
-msgstr ""
+msgstr "Uppdaterad"
 
 #: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
 #: src/ContainerDetails.jsx:39 src/Images.jsx:189
@@ -524,18 +524,17 @@ msgid "Updating..."
 msgstr "Läser in …"
 
 #: src/AutoUpdateModal.jsx:145
-#, fuzzy
-#| msgid "No containers"
 msgid "No auto-update containers"
-msgstr "Inga behållare"
+msgstr "Inga automatiskt uppdaterade behållare"
 
 #: src/AutoUpdateModal.jsx:146
 msgid "There are no containers with an auto-update configuration."
 msgstr ""
+"Det finns inga behållare med en konfiguration för automatisk uppdatering."
 
 #: src/AutoUpdateModal.jsx:147
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Söker efter uppdateringar..."
 
 #: src/AutoUpdateModal.jsx:154
 msgid "Update"
