@@ -489,10 +489,8 @@ msgid "Updated"
 msgstr "최신화됩니다"
 
 #: src/AutoUpdateModal.jsx:29
-#, fuzzy
-#| msgid "not available"
 msgid "Update available"
-msgstr "사용할 수 없음"
+msgstr "사용 가능한 최신화"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
