@@ -10,7 +10,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
-"Last-Translator: 김인수 <simmon@nplob.com>\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/ko/>\n"
 "Language: ko\n"
@@ -515,10 +516,8 @@ msgid "User:"
 msgstr "사용자:"
 
 #: src/AutoUpdateModal.jsx:137
-#, fuzzy
-#| msgid "Loading..."
 msgid "Updating..."
-msgstr "적재 중..."
+msgstr "최신화 중..."
 
 #: src/AutoUpdateModal.jsx:145
 msgid "No auto-update containers"
@@ -530,15 +529,15 @@ msgstr "자동-최신화 구성을 갖는 컨테이너가 없습니다."
 
 #: src/AutoUpdateModal.jsx:147
 msgid "Checking for updates..."
-msgstr ""
+msgstr "최신화 확인 중…"
 
 #: src/AutoUpdateModal.jsx:154
 msgid "Update"
-msgstr ""
+msgstr "최신화"
 
 #: src/AutoUpdateModal.jsx:160
 msgid "Close"
-msgstr ""
+msgstr "닫기"
 
 #: src/ContainerTerminal.jsx:250
 msgid "Container is not running"
