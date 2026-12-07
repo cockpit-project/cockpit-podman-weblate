@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 03:33+0000\n"
-"PO-Revision-Date: 2026-10-21 08:18+0000\n"
+"PO-Revision-Date: 2026-12-08 05:18+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.fedoraproject.org/projects/cockpit/cockpit-podman/zh_Hant/>\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -210,7 +210,7 @@ msgstr "檢查健康狀態"
 
 #: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
 msgid "Auto update"
-msgstr ""
+msgstr "自動更新"
 
 #: src/Containers.jsx:356
 msgid "Terminal not available"
@@ -481,15 +481,15 @@ msgstr "健康測試己失敗"
 
 #: src/AutoUpdateModal.jsx:26
 msgid "Failed"
-msgstr ""
+msgstr "己失敗"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
-msgstr ""
+msgstr "已進行還原"
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
-msgstr ""
+msgstr "已更新"
 
 #: src/AutoUpdateModal.jsx:29
 #, fuzzy
@@ -499,7 +499,7 @@ msgstr "不提供"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
-msgstr ""
+msgstr "最新資訊"
 
 #: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
 #: src/ContainerDetails.jsx:39 src/Images.jsx:189
@@ -534,19 +534,19 @@ msgstr "無容器"
 
 #: src/AutoUpdateModal.jsx:146
 msgid "There are no containers with an auto-update configuration."
-msgstr ""
+msgstr "沒有任何容器具有自動更新組態設定。"
 
 #: src/AutoUpdateModal.jsx:147
 msgid "Checking for updates..."
-msgstr ""
+msgstr "正在檢查是否有更新..."
 
 #: src/AutoUpdateModal.jsx:154
 msgid "Update"
-msgstr ""
+msgstr "更新"
 
 #: src/AutoUpdateModal.jsx:160
 msgid "Close"
-msgstr ""
+msgstr "關閉"
 
 #: src/ContainerTerminal.jsx:250
 msgid "Container is not running"
