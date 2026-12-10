@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 12:03+0000\n"
-"PO-Revision-Date: 2026-12-03 15:52+0000\n"
+"PO-Revision-Date: 2026-12-10 09:02+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -204,7 +204,7 @@ msgstr "Pārbauda stāvokli"
 
 #: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
 msgid "Auto update"
-msgstr ""
+msgstr "Automātiska atjaunināšana"
 
 #: src/Containers.jsx:356
 msgid "Terminal not available"
@@ -480,25 +480,23 @@ msgstr "Neveiksmīga stāvokļa pārbaude"
 
 #: src/AutoUpdateModal.jsx:26
 msgid "Failed"
-msgstr ""
+msgstr "Neizdevās"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
-msgstr ""
+msgstr "Atritināts"
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
-msgstr ""
+msgstr "Atjaunināts"
 
 #: src/AutoUpdateModal.jsx:29
-#, fuzzy
-#| msgid "not available"
 msgid "Update available"
-msgstr "nav pieejams"
+msgstr "Pieejams atjauninājums"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
-msgstr ""
+msgstr "Atjaunināts"
 
 #: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
 #: src/ContainerDetails.jsx:39 src/Images.jsx:189
@@ -520,32 +518,28 @@ msgid "User:"
 msgstr "Lietotājs:"
 
 #: src/AutoUpdateModal.jsx:137
-#, fuzzy
-#| msgid "Loading..."
 msgid "Updating..."
-msgstr "Ielādē..."
+msgstr "Atjaunina..."
 
 #: src/AutoUpdateModal.jsx:145
-#, fuzzy
-#| msgid "No containers"
 msgid "No auto-update containers"
-msgstr "Nav konteineru"
+msgstr "Nav automātiski atjaunināmu konteineru"
 
 #: src/AutoUpdateModal.jsx:146
 msgid "There are no containers with an auto-update configuration."
-msgstr ""
+msgstr "Nav neviena konteinera ar automātiskās atjaunināšanas konfigurāciju."
 
 #: src/AutoUpdateModal.jsx:147
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Pārbauda atjauninājumus..."
 
 #: src/AutoUpdateModal.jsx:154
 msgid "Update"
-msgstr ""
+msgstr "Atjaunināt"
 
 #: src/AutoUpdateModal.jsx:160
 msgid "Close"
-msgstr ""
+msgstr "Aizvērt"
 
 #: src/ContainerTerminal.jsx:250
 msgid "Container is not running"
