@@ -492,7 +492,7 @@ msgstr "Jsou k dispozici aktualizace"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
-msgstr ""
+msgstr "Aktuální"
 
 #: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
 #: src/ContainerDetails.jsx:39 src/Images.jsx:189
@@ -514,10 +514,8 @@ msgid "User:"
 msgstr "Uživatel:"
 
 #: src/AutoUpdateModal.jsx:137
-#, fuzzy
-#| msgid "Loading..."
 msgid "Updating..."
-msgstr "Načítání…"
+msgstr "Aktualizace..."
 
 #: src/AutoUpdateModal.jsx:145
 #, fuzzy
