@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:03+0000\n"
+"POT-Creation-Date: 2026-12-09 15:28+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://translate.fedoraproject.org/projects/"
@@ -55,7 +55,7 @@ msgid "Cancel"
 msgstr "გაუქმება"
 
 #: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
-#: src/app.jsx:677 src/Images.jsx:145
+#: src/app.jsx:690 src/Images.jsx:145
 msgid "system"
 msgstr "სისტემა"
 
@@ -603,15 +603,15 @@ msgstr "კონტეინერის სახელის გადარ�
 msgid "user"
 msgstr "მომხმარებელი"
 
-#: src/app.jsx:690 src/ImageRunModal.jsx:855
+#: src/app.jsx:703 src/ImageRunModal.jsx:855
 msgid "User"
 msgstr "მომხმარებელი"
 
-#: src/app.jsx:842
+#: src/app.jsx:855
 msgid "Podman service failed"
 msgstr "Podman-ის სერვისი ჩავარდა"
 
-#: src/app.jsx:846
+#: src/app.jsx:859
 msgid "Troubleshoot"
 msgstr "პრობლემების პოვნა"
 

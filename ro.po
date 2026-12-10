@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:03+0000\n"
+"POT-Creation-Date: 2026-12-09 15:28+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/"
@@ -62,7 +62,7 @@ msgid "Cancel"
 msgstr "Anulează"
 
 #: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
-#: src/app.jsx:677 src/Images.jsx:145
+#: src/app.jsx:690 src/Images.jsx:145
 msgid "system"
 msgstr "sistem"
 
@@ -613,15 +613,15 @@ msgstr "Redenumește containerul $0"
 msgid "user"
 msgstr "utilizator"
 
-#: src/app.jsx:690 src/ImageRunModal.jsx:855
+#: src/app.jsx:703 src/ImageRunModal.jsx:855
 msgid "User"
 msgstr "Utilizator"
 
-#: src/app.jsx:842
+#: src/app.jsx:855
 msgid "Podman service failed"
 msgstr "Serviciul Podman a eșuat"
 
-#: src/app.jsx:846
+#: src/app.jsx:859
 msgid "Troubleshoot"
 msgstr "Soluționare probleme"
 

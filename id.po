@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:03+0000\n"
+"POT-Creation-Date: 2026-12-09 15:28+0000\n"
 "PO-Revision-Date: 2026-04-20 02:34+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://translate.fedoraproject.org/projects/"
@@ -61,7 +61,7 @@ msgid "Cancel"
 msgstr "Batal"
 
 #: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
-#: src/app.jsx:677 src/Images.jsx:145
+#: src/app.jsx:690 src/Images.jsx:145
 msgid "system"
 msgstr "sistem"
 
@@ -617,15 +617,15 @@ msgstr "Ganti nama kontainer ( $0 )"
 msgid "user"
 msgstr "pengguna"
 
-#: src/app.jsx:690 src/ImageRunModal.jsx:855
+#: src/app.jsx:703 src/ImageRunModal.jsx:855
 msgid "User"
 msgstr "Pengguna"
 
-#: src/app.jsx:842
+#: src/app.jsx:855
 msgid "Podman service failed"
 msgstr "Layanan Podman gagal"
 
-#: src/app.jsx:846
+#: src/app.jsx:859
 msgid "Troubleshoot"
 msgstr "Pemecahan masalah"
 

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:03+0000\n"
+"POT-Creation-Date: 2026-12-09 15:28+0000\n"
 "PO-Revision-Date: 2026-04-09 13:58+0000\n"
 "Last-Translator: ButterflyOfFire "
 "<butterflyoffire@users.noreply.translate.fedoraproject.org>\n"
@@ -62,7 +62,7 @@ msgid "Cancel"
 msgstr "Semmet"
 
 #: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
-#: src/app.jsx:677 src/Images.jsx:145
+#: src/app.jsx:690 src/Images.jsx:145
 msgid "system"
 msgstr "anagraw"
 
@@ -611,15 +611,15 @@ msgstr ""
 msgid "user"
 msgstr "aseqdac"
 
-#: src/app.jsx:690 src/ImageRunModal.jsx:855
+#: src/app.jsx:703 src/ImageRunModal.jsx:855
 msgid "User"
 msgstr "Aseqdac"
 
-#: src/app.jsx:842
+#: src/app.jsx:855
 msgid "Podman service failed"
 msgstr ""
 
-#: src/app.jsx:846
+#: src/app.jsx:859
 msgid "Troubleshoot"
 msgstr ""
 
