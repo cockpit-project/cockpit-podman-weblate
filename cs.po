@@ -6,8 +6,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 15:28+0000\n"
 "PO-Revision-Date: 2026-12-10 21:05+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Czech <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/cs/>\n"
 "Language: cs\n"
@@ -201,7 +200,7 @@ msgstr "Kontroluje se stav"
 
 #: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
 msgid "Auto update"
-msgstr ""
+msgstr "Automatická aktualizace"
 
 #: src/Containers.jsx:356
 msgid "Terminal not available"
@@ -480,7 +479,7 @@ msgstr "Nepodařilo se"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
-msgstr ""
+msgstr "Navráceno do předchozího stavu"
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
@@ -488,7 +487,7 @@ msgstr "Aktualizováno"
 
 #: src/AutoUpdateModal.jsx:29
 msgid "Update available"
-msgstr "Jsou k dispozici aktualizace"
+msgstr "Je k dispozici aktualizace"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
@@ -515,17 +514,17 @@ msgstr "Uživatel:"
 
 #: src/AutoUpdateModal.jsx:137
 msgid "Updating..."
-msgstr "Aktualizace..."
+msgstr "Aktualizování…"
 
 #: src/AutoUpdateModal.jsx:145
-#, fuzzy
-#| msgid "No containers"
 msgid "No auto-update containers"
-msgstr "Žádné kontejnery"
+msgstr "Žádné automaticky aktualizované kontejnery"
 
 #: src/AutoUpdateModal.jsx:146
 msgid "There are no containers with an auto-update configuration."
 msgstr ""
+"Nejsou zde žádné kontejnery, které by měly nastavené automatické "
+"aktualizování."
 
 #: src/AutoUpdateModal.jsx:147
 msgid "Checking for updates..."
