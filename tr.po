@@ -9,8 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-13 16:39+0000\n"
 "PO-Revision-Date: 2026-12-14 20:18+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Burak Yavuz <hitowerdigit@hotmail.com>\n"
 "Language-Team: Turkish <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/tr/>\n"
 "Language: tr\n"
@@ -337,10 +336,8 @@ msgid "Containers"
 msgstr "Kapsayıcılar"
 
 #: src/Containers.jsx:1014
-#, fuzzy
-#| msgid "Container port"
 msgid "Containers of pod $0"
-msgstr "Kapsayıcı bağlantı noktası"
+msgstr "$0 bölmesi kapsayıcıları"
 
 #: src/Containers.jsx:1030
 msgid "Create container in pod"
@@ -1309,7 +1306,7 @@ msgstr "Günlükler yükleniyor..."
 
 #: src/ContainerLogs.jsx:151
 msgid "Streaming disconnected"
-msgstr ""
+msgstr "Akış bağlantısı kesildi"
 
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
