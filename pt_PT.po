@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 17:15+0000\n"
+"POT-Creation-Date: 2026-12-13 16:39+0000\n"
 "PO-Revision-Date: 2025-05-16 21:59+0000\n"
 "Last-Translator: Rui Cruz <rmfc27@outlook.pt>\n"
 "Language-Team: Portuguese (Portugal) <https://translate.fedoraproject.org/"
@@ -25,38 +25,38 @@ msgstr ""
 msgid "Failed to checkpoint container $0"
 msgstr "Falha ao verificar o contentor $0"
 
-#: src/ContainerCheckpointModal.jsx:46
+#: src/ContainerCheckpointModal.jsx:47
 msgid "Checkpoint container $0"
 msgstr "Verificar contentor $0"
 
-#: src/ContainerCheckpointModal.jsx:49 src/ContainerRestoreModal.jsx:52
+#: src/ContainerCheckpointModal.jsx:50 src/ContainerRestoreModal.jsx:53
 msgid "Keep all temporary checkpoint files"
 msgstr "Manter todos os ficheiros de controlo temporários"
 
-#: src/ContainerCheckpointModal.jsx:51
+#: src/ContainerCheckpointModal.jsx:52
 msgid "Leave running after writing checkpoint to disk"
 msgstr "Deixar em execução após a escrita do ponto de controlo para disco"
 
-#: src/ContainerCheckpointModal.jsx:54
+#: src/ContainerCheckpointModal.jsx:55
 msgid "Support preserving established TCP connections"
 msgstr "Suportar preservação das ligações TCP estabelecidas"
 
-#: src/ContainerCheckpointModal.jsx:63 src/Containers.jsx:246
+#: src/ContainerCheckpointModal.jsx:64 src/Containers.jsx:246
 msgid "Checkpoint"
 msgstr "Ponto de controlo"
 
-#: src/ContainerCheckpointModal.jsx:67 src/PruneUnusedContainersModal.jsx:112
+#: src/ContainerCheckpointModal.jsx:68 src/PruneUnusedContainersModal.jsx:112
 #: src/ForceRemoveModal.jsx:34 src/ContainerRenameModal.jsx:100
 #: src/ImageSearchModal.jsx:226 src/PodActions.jsx:72
-#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:73
-#: src/ContainerCommitModal.jsx:167 src/ImageRunModal.jsx:1233
+#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:74
+#: src/ContainerCommitModal.jsx:168 src/ImageRunModal.jsx:1233
 #: src/ImageDeleteModal.jsx:126 src/ContainerDeleteModal.jsx:44
 #: src/PruneUnusedImagesModal.jsx:113
 msgid "Cancel"
 msgstr "Cancelar"
 
 #: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
-#: src/app.jsx:690 src/Images.jsx:145
+#: src/app.jsx:689 src/Images.jsx:145
 msgid "system"
 msgstr "sistema"
 
@@ -78,7 +78,7 @@ msgstr "Não foi possível remover o 'container' $0"
 msgid "Name"
 msgstr "Nome"
 
-#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:41 src/util.tsx:44
+#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:40 src/util.tsx:43
 #: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:81 src/Images.jsx:191
 msgid "Created"
 msgstr "Criado"
@@ -175,7 +175,7 @@ msgid "Stop"
 msgstr "Parar"
 
 #: src/Containers.jsx:199 src/Containers.jsx:214 src/ContainerHealthLogs.jsx:30
-#: src/util.tsx:41 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
+#: src/util.tsx:40 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
 msgid "Restart"
 msgstr "Reiniciar"
 
@@ -200,11 +200,11 @@ msgstr "Retomar"
 msgid "Start"
 msgstr "Iniciar"
 
-#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:69
+#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:70
 msgid "Restore"
 msgstr "Restaurar"
 
-#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:154
+#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:155
 msgid "Commit"
 msgstr "Comprometer"
 
@@ -365,6 +365,12 @@ msgstr "Criar contentor"
 msgid "Containers"
 msgstr "Contentores"
 
+#: src/Containers.jsx:1014
+#, fuzzy
+#| msgid "Container port"
+msgid "Containers of pod $0"
+msgstr "Porta do contentor"
+
 #: src/Containers.jsx:1030
 msgid "Create container in pod"
 msgstr "Criar contentor no pod"
@@ -401,6 +407,14 @@ msgstr "Endereço IP"
 msgid ""
 "If host IP is set to 0.0.0.0 or not set at all, the port will be bound on "
 "all IPs on the host."
+msgstr ""
+
+#: src/PublishPort.jsx:63 src/PublishPort.jsx:84 src/ImageRunModal.jsx:867
+#: src/ImageRunModal.jsx:892 src/ImageRunModal.jsx:978
+#: src/ImageRunModal.jsx:1008 src/ImageRunModal.jsx:1097
+#: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
+#: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
+msgid "More info"
 msgstr ""
 
 #: src/PublishPort.jsx:78
@@ -546,7 +560,7 @@ msgstr ""
 msgid "Image"
 msgstr "Imagem"
 
-#: src/AutoUpdateModal.jsx:119 src/util.tsx:44
+#: src/AutoUpdateModal.jsx:119 src/util.tsx:43
 msgid "Error"
 msgstr "Erro"
 
@@ -590,11 +604,11 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: src/ContainerTerminal.jsx:250
+#: src/ContainerTerminal.jsx:248
 msgid "Container is not running"
 msgstr "O contentor não está a funcionar"
 
-#: src/ContainerTerminal.jsx:254
+#: src/ContainerTerminal.jsx:252
 msgid "Error occurred while connecting console"
 msgstr "Ocorreu um erro ao ligar o terminal"
 
@@ -662,17 +676,17 @@ msgstr "Restaurar o 'container' $0"
 msgid "user"
 msgstr "utilizador"
 
-#: src/app.jsx:703 src/ImageRunModal.jsx:855
+#: src/app.jsx:702 src/ImageRunModal.jsx:855
 msgid "User"
 msgstr "Utilizador"
 
-#: src/app.jsx:855
+#: src/app.jsx:846
 #, fuzzy
 #| msgid "Podman service is not active"
 msgid "Podman service failed"
 msgstr "O serviço Podman não está ativo"
 
-#: src/app.jsx:859
+#: src/app.jsx:850
 msgid "Troubleshoot"
 msgstr "Resolução de problemas"
 
@@ -777,29 +791,29 @@ msgstr "Etiqueta"
 msgid "Download"
 msgstr "Transferir"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ContainerDetails.jsx:18
+#: src/util.tsx:40 src/util.tsx:43 src/ContainerDetails.jsx:18
 msgid "Exited"
 msgstr "Saiu"
 
-#: src/util.tsx:41 src/util.tsx:44
+#: src/util.tsx:40 src/util.tsx:43
 msgid "Paused"
 msgstr "Em pausa"
 
-#: src/util.tsx:41 src/util.tsx:44
+#: src/util.tsx:40 src/util.tsx:43
 msgid "Stopped"
 msgstr "Parado"
 
-#: src/util.tsx:41
+#: src/util.tsx:40
 #, fuzzy
 #| msgid "removing"
 msgid "Removing"
 msgstr "a remover"
 
-#: src/util.tsx:41
+#: src/util.tsx:40
 msgid "Configured"
 msgstr "Configurado"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ImageUsedBy.jsx:37
+#: src/util.tsx:40 src/util.tsx:43 src/ImageUsedBy.jsx:37
 msgid "Running"
 msgstr "A executar"
 
@@ -846,6 +860,10 @@ msgstr "Privado"
 #: src/ContainerHeader.tsx:46
 msgid "Type to filter…"
 msgstr "Digite para filtrar…"
+
+#: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:35 src/Images.jsx:192
+msgid "ID"
+msgstr "Id."
 
 #: src/ImageHistory.jsx:34
 msgid "Created by"
@@ -964,19 +982,19 @@ msgstr "Mensagem de erro"
 msgid "Failed to restore container $0"
 msgstr "Não foi possível restaurar o 'container' $0"
 
-#: src/ContainerRestoreModal.jsx:49
+#: src/ContainerRestoreModal.jsx:50
 msgid "Restore container $0"
 msgstr "Restaurar o 'container' $0"
 
-#: src/ContainerRestoreModal.jsx:54
+#: src/ContainerRestoreModal.jsx:55
 msgid "Restore with established TCP connections"
 msgstr "Restaurar com ligações TCP estabelecidas"
 
-#: src/ContainerRestoreModal.jsx:57
+#: src/ContainerRestoreModal.jsx:58
 msgid "Ignore IP address if set statically"
 msgstr "Ignorar o endereço IP, se definido estaticamente"
 
-#: src/ContainerRestoreModal.jsx:60
+#: src/ContainerRestoreModal.jsx:61
 msgid "Ignore MAC address if set statically"
 msgstr "Ignorar o endereço MAC, se definido estaticamente"
 
@@ -1028,15 +1046,15 @@ msgstr ""
 msgid "Use legacy Docker format"
 msgstr ""
 
-#: src/ContainerCommitModal.jsx:142
+#: src/ContainerCommitModal.jsx:143
 msgid "Commit container"
 msgstr "Autorizar contentor"
 
-#: src/ContainerCommitModal.jsx:143
+#: src/ContainerCommitModal.jsx:144
 msgid "Create a new image based on the current state of the $0 container."
 msgstr "Cria uma nova imagem com base no estado atual do contentor $0."
 
-#: src/ContainerCommitModal.jsx:161
+#: src/ContainerCommitModal.jsx:162
 #, fuzzy
 #| msgid "Force stop"
 msgid "Force commit"
@@ -1411,6 +1429,10 @@ msgstr "Nenhum ''container'' está a utilizar esta imagem"
 msgid "Loading logs..."
 msgstr "A carregar os 'logs'..."
 
+#: src/ContainerLogs.jsx:151
+msgid "Streaming disconnected"
+msgstr ""
+
 #: src/ImageDeleteModal.jsx:53
 #, fuzzy
 #| msgid "Failed to force remove container $0"
@@ -1466,10 +1488,6 @@ msgstr "A eliminação de um contentor irá apagar todos os dados nele contidos.
 #| msgid "Up since $0"
 msgid "Up since:"
 msgstr "Até $0"
-
-#: src/ContainerDetails.jsx:35 src/Images.jsx:192
-msgid "ID"
-msgstr "Id."
 
 #: src/ContainerDetails.jsx:50
 msgid "systemd service"

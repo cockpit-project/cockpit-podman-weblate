@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 17:15+0000\n"
+"POT-Creation-Date: 2026-12-13 16:39+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://translate.fedoraproject.org/projects/"
@@ -24,38 +24,38 @@ msgstr ""
 msgid "Failed to checkpoint container $0"
 msgstr "კონტეინერის ($0) საკონტროლო წერტილის შეცდომა"
 
-#: src/ContainerCheckpointModal.jsx:46
+#: src/ContainerCheckpointModal.jsx:47
 msgid "Checkpoint container $0"
 msgstr "საკონტროლო წერტილის კონტეინერი ($0)"
 
-#: src/ContainerCheckpointModal.jsx:49 src/ContainerRestoreModal.jsx:52
+#: src/ContainerCheckpointModal.jsx:50 src/ContainerRestoreModal.jsx:53
 msgid "Keep all temporary checkpoint files"
 msgstr "საკონტროლო წერტილის ყველა დროებითი ფაილის შენახვა"
 
-#: src/ContainerCheckpointModal.jsx:51
+#: src/ContainerCheckpointModal.jsx:52
 msgid "Leave running after writing checkpoint to disk"
 msgstr "საკონტროლო წერტილის დისკზე ჩაწერის შემდეგ გაშვებულად დატოვება"
 
-#: src/ContainerCheckpointModal.jsx:54
+#: src/ContainerCheckpointModal.jsx:55
 msgid "Support preserving established TCP connections"
 msgstr "დამყარებული TCP კავშირების შენარჩუნების მხარდაჭერა"
 
-#: src/ContainerCheckpointModal.jsx:63 src/Containers.jsx:246
+#: src/ContainerCheckpointModal.jsx:64 src/Containers.jsx:246
 msgid "Checkpoint"
 msgstr "საკონტროლო წერტილი"
 
-#: src/ContainerCheckpointModal.jsx:67 src/PruneUnusedContainersModal.jsx:112
+#: src/ContainerCheckpointModal.jsx:68 src/PruneUnusedContainersModal.jsx:112
 #: src/ForceRemoveModal.jsx:34 src/ContainerRenameModal.jsx:100
 #: src/ImageSearchModal.jsx:226 src/PodActions.jsx:72
-#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:73
-#: src/ContainerCommitModal.jsx:167 src/ImageRunModal.jsx:1233
+#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:74
+#: src/ContainerCommitModal.jsx:168 src/ImageRunModal.jsx:1233
 #: src/ImageDeleteModal.jsx:126 src/ContainerDeleteModal.jsx:44
 #: src/PruneUnusedImagesModal.jsx:113
 msgid "Cancel"
 msgstr "გაუქმება"
 
 #: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
-#: src/app.jsx:690 src/Images.jsx:145
+#: src/app.jsx:689 src/Images.jsx:145
 msgid "system"
 msgstr "სისტემა"
 
@@ -73,7 +73,7 @@ msgstr "გამოუყენებელი კონტეინერე�
 msgid "Name"
 msgstr "სახელი"
 
-#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:41 src/util.tsx:44
+#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:40 src/util.tsx:43
 #: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:81 src/Images.jsx:191
 msgid "Created"
 msgstr "შექმნილია"
@@ -152,7 +152,7 @@ msgid "Stop"
 msgstr "გაჩერება"
 
 #: src/Containers.jsx:199 src/Containers.jsx:214 src/ContainerHealthLogs.jsx:30
-#: src/util.tsx:41 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
+#: src/util.tsx:40 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
 msgid "Restart"
 msgstr "გადატვირთვა"
 
@@ -177,11 +177,11 @@ msgstr "გაგრძელება"
 msgid "Start"
 msgstr "დაწყება"
 
-#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:69
+#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:70
 msgid "Restore"
 msgstr "აღდგენა"
 
-#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:154
+#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:155
 msgid "Commit"
 msgstr "გადაცემა"
 
@@ -336,6 +336,12 @@ msgstr "კონტეინერის შექმნა"
 msgid "Containers"
 msgstr "კონტეინერები"
 
+#: src/Containers.jsx:1014
+#, fuzzy
+#| msgid "Container port"
+msgid "Containers of pod $0"
+msgstr "კონტეინერის პორტი"
+
 #: src/Containers.jsx:1030
 msgid "Create container in pod"
 msgstr "pod-ში კონტეინერის შექმნა"
@@ -371,6 +377,14 @@ msgid ""
 msgstr ""
 "თუ ჰოსტის IP დაყენებულია 0.0.0.0-ზე, ან დაყენებული არაა, პორტი ჰოსტზე "
 "არსებულ ყველა IP-ზე იქნება მიმაგრებული."
+
+#: src/PublishPort.jsx:63 src/PublishPort.jsx:84 src/ImageRunModal.jsx:867
+#: src/ImageRunModal.jsx:892 src/ImageRunModal.jsx:978
+#: src/ImageRunModal.jsx:1008 src/ImageRunModal.jsx:1097
+#: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
+#: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
+msgid "More info"
+msgstr ""
 
 #: src/PublishPort.jsx:78
 msgid "Host port"
@@ -501,7 +515,7 @@ msgstr "განახლებულია"
 msgid "Image"
 msgstr "გამოსახულება"
 
-#: src/AutoUpdateModal.jsx:119 src/util.tsx:44
+#: src/AutoUpdateModal.jsx:119 src/util.tsx:43
 msgid "Error"
 msgstr "შეცდომა"
 
@@ -539,11 +553,11 @@ msgstr "განახლება"
 msgid "Close"
 msgstr "დახურვა"
 
-#: src/ContainerTerminal.jsx:250
+#: src/ContainerTerminal.jsx:248
 msgid "Container is not running"
 msgstr "კონტეინერი გაშვებული არაა"
 
-#: src/ContainerTerminal.jsx:254
+#: src/ContainerTerminal.jsx:252
 msgid "Error occurred while connecting console"
 msgstr "კონსოლთან დაკავშირების შეცდომა"
 
@@ -603,15 +617,15 @@ msgstr "კონტეინერის სახელის გადარ�
 msgid "user"
 msgstr "მომხმარებელი"
 
-#: src/app.jsx:703 src/ImageRunModal.jsx:855
+#: src/app.jsx:702 src/ImageRunModal.jsx:855
 msgid "User"
 msgstr "მომხმარებელი"
 
-#: src/app.jsx:855
+#: src/app.jsx:846
 msgid "Podman service failed"
 msgstr "Podman-ის სერვისი ჩავარდა"
 
-#: src/app.jsx:859
+#: src/app.jsx:850
 msgid "Troubleshoot"
 msgstr "პრობლემების პოვნა"
 
@@ -708,27 +722,27 @@ msgstr "ჭდე"
 msgid "Download"
 msgstr "გადმოწერა"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ContainerDetails.jsx:18
+#: src/util.tsx:40 src/util.tsx:43 src/ContainerDetails.jsx:18
 msgid "Exited"
 msgstr "გამოსული"
 
-#: src/util.tsx:41 src/util.tsx:44
+#: src/util.tsx:40 src/util.tsx:43
 msgid "Paused"
 msgstr "შეჩერებულია"
 
-#: src/util.tsx:41 src/util.tsx:44
+#: src/util.tsx:40 src/util.tsx:43
 msgid "Stopped"
 msgstr "გაჩერებულია"
 
-#: src/util.tsx:41
+#: src/util.tsx:40
 msgid "Removing"
 msgstr "წაშლა"
 
-#: src/util.tsx:41
+#: src/util.tsx:40
 msgid "Configured"
 msgstr "მორგებულია"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ImageUsedBy.jsx:37
+#: src/util.tsx:40 src/util.tsx:43 src/ImageUsedBy.jsx:37
 msgid "Running"
 msgstr "გაშვებულია"
 
@@ -771,6 +785,10 @@ msgstr "პირადი"
 #: src/ContainerHeader.tsx:46
 msgid "Type to filter…"
 msgstr "გაფილტვრისთვის აკრიფეთ…"
+
+#: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:35 src/Images.jsx:192
+msgid "ID"
+msgstr "ID"
 
 #: src/ImageHistory.jsx:34
 msgid "Created by"
@@ -877,19 +895,19 @@ msgstr "შეცდომის შეტყობინება"
 msgid "Failed to restore container $0"
 msgstr "კონტეინერის ($0) აღდგენის შეცდომა"
 
-#: src/ContainerRestoreModal.jsx:49
+#: src/ContainerRestoreModal.jsx:50
 msgid "Restore container $0"
 msgstr "კონტეინერის აღდგენა ($0)"
 
-#: src/ContainerRestoreModal.jsx:54
+#: src/ContainerRestoreModal.jsx:55
 msgid "Restore with established TCP connections"
 msgstr "დამყარებული TCP კავშირებით აღდგენა"
 
-#: src/ContainerRestoreModal.jsx:57
+#: src/ContainerRestoreModal.jsx:58
 msgid "Ignore IP address if set statically"
 msgstr "სტატიკურად მინიჭებული IP მისამართის იგნორი"
 
-#: src/ContainerRestoreModal.jsx:60
+#: src/ContainerRestoreModal.jsx:61
 msgid "Ignore MAC address if set statically"
 msgstr "სტატიკურად მინიჭებული MAC მისამართის იგნორი"
 
@@ -936,15 +954,15 @@ msgstr ""
 msgid "Use legacy Docker format"
 msgstr "Docker-ის ძველი ფორმატის გამოყენება"
 
-#: src/ContainerCommitModal.jsx:142
+#: src/ContainerCommitModal.jsx:143
 msgid "Commit container"
 msgstr "კონტეინერის გაგზავნა"
 
-#: src/ContainerCommitModal.jsx:143
+#: src/ContainerCommitModal.jsx:144
 msgid "Create a new image based on the current state of the $0 container."
 msgstr "კონტეინერის ($0) მდგომარეობაზე დამყარებული ახალი გამოსახულების შექმნა."
 
-#: src/ContainerCommitModal.jsx:161
+#: src/ContainerCommitModal.jsx:162
 msgid "Force commit"
 msgstr "ძალით გადაგზავნა"
 
@@ -1289,6 +1307,10 @@ msgstr "ამ გამოსახულებას არცერთი კ
 msgid "Loading logs..."
 msgstr "ჟურნალის ჩატვირთვა..."
 
+#: src/ContainerLogs.jsx:151
+msgid "Streaming disconnected"
+msgstr ""
+
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
 msgstr "გამოსახულების ($0) ძალით წაშლა შეუძლებელია"
@@ -1334,10 +1356,6 @@ msgstr "კონტეინერის წაშლა მასში ყვ
 #: src/ContainerDetails.jsx:16
 msgid "Up since:"
 msgstr "აქტიურია საიდან:"
-
-#: src/ContainerDetails.jsx:35 src/Images.jsx:192
-msgid "ID"
-msgstr "ID"
 
 #: src/ContainerDetails.jsx:50
 msgid "systemd service"

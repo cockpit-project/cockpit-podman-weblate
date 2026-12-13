@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 17:15+0000\n"
+"POT-Creation-Date: 2026-12-13 16:39+0000\n"
 "PO-Revision-Date: 2026-12-10 09:02+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
@@ -24,38 +24,38 @@ msgstr ""
 msgid "Failed to checkpoint container $0"
 msgstr "Neizdevās izveidot konteinera $0 kontrolpunktu"
 
-#: src/ContainerCheckpointModal.jsx:46
+#: src/ContainerCheckpointModal.jsx:47
 msgid "Checkpoint container $0"
 msgstr "Izveidot konteinera $0 kontrolpunktu"
 
-#: src/ContainerCheckpointModal.jsx:49 src/ContainerRestoreModal.jsx:52
+#: src/ContainerCheckpointModal.jsx:50 src/ContainerRestoreModal.jsx:53
 msgid "Keep all temporary checkpoint files"
 msgstr "Paturēt visas pagaidu kontrolpunkta datnes"
 
-#: src/ContainerCheckpointModal.jsx:51
+#: src/ContainerCheckpointModal.jsx:52
 msgid "Leave running after writing checkpoint to disk"
 msgstr "Pēc kontrolpunkta ierakstīšanas diskā atstāt darbojamies"
 
-#: src/ContainerCheckpointModal.jsx:54
+#: src/ContainerCheckpointModal.jsx:55
 msgid "Support preserving established TCP connections"
 msgstr "Atbalstīt izveidoto TCP savienojumu saglabāšanu"
 
-#: src/ContainerCheckpointModal.jsx:63 src/Containers.jsx:246
+#: src/ContainerCheckpointModal.jsx:64 src/Containers.jsx:246
 msgid "Checkpoint"
 msgstr "Kontrolpunkts"
 
-#: src/ContainerCheckpointModal.jsx:67 src/PruneUnusedContainersModal.jsx:112
+#: src/ContainerCheckpointModal.jsx:68 src/PruneUnusedContainersModal.jsx:112
 #: src/ForceRemoveModal.jsx:34 src/ContainerRenameModal.jsx:100
 #: src/ImageSearchModal.jsx:226 src/PodActions.jsx:72
-#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:73
-#: src/ContainerCommitModal.jsx:167 src/ImageRunModal.jsx:1233
+#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:74
+#: src/ContainerCommitModal.jsx:168 src/ImageRunModal.jsx:1233
 #: src/ImageDeleteModal.jsx:126 src/ContainerDeleteModal.jsx:44
 #: src/PruneUnusedImagesModal.jsx:113
 msgid "Cancel"
 msgstr "Atcelt"
 
 #: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
-#: src/app.jsx:690 src/Images.jsx:145
+#: src/app.jsx:689 src/Images.jsx:145
 msgid "system"
 msgstr "sistēma"
 
@@ -73,7 +73,7 @@ msgstr "Neizdevās iztīrīt neizmantotos konteinerus"
 msgid "Name"
 msgstr "Nosaukums"
 
-#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:41 src/util.tsx:44
+#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:40 src/util.tsx:43
 #: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:81 src/Images.jsx:191
 msgid "Created"
 msgstr "Izveidots"
@@ -152,7 +152,7 @@ msgid "Stop"
 msgstr "Apturēt"
 
 #: src/Containers.jsx:199 src/Containers.jsx:214 src/ContainerHealthLogs.jsx:30
-#: src/util.tsx:41 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
+#: src/util.tsx:40 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
 msgid "Restart"
 msgstr "Pārstartēt"
 
@@ -177,11 +177,11 @@ msgstr "Atsākt"
 msgid "Start"
 msgstr "Palaist"
 
-#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:69
+#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:70
 msgid "Restore"
 msgstr "Atjaunot"
 
-#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:154
+#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:155
 msgid "Commit"
 msgstr "Iesniegt"
 
@@ -337,6 +337,12 @@ msgstr "Izveidot konteineru"
 msgid "Containers"
 msgstr "Konteineri"
 
+#: src/Containers.jsx:1014
+#, fuzzy
+#| msgid "Container port"
+msgid "Containers of pod $0"
+msgstr "Konteinera ports"
+
 #: src/Containers.jsx:1030
 msgid "Create container in pod"
 msgstr "Izveidot konteineru podā"
@@ -372,6 +378,14 @@ msgid ""
 msgstr ""
 "Ja resursdatora IP ir iestatīta uz 0.0.0.0 vai nav iestatīta vispār, ports "
 "tiks piesaistīts visām resursdatora IP adresēm."
+
+#: src/PublishPort.jsx:63 src/PublishPort.jsx:84 src/ImageRunModal.jsx:867
+#: src/ImageRunModal.jsx:892 src/ImageRunModal.jsx:978
+#: src/ImageRunModal.jsx:1008 src/ImageRunModal.jsx:1097
+#: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
+#: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
+msgid "More info"
+msgstr ""
 
 #: src/PublishPort.jsx:78
 msgid "Host port"
@@ -503,7 +517,7 @@ msgstr "Atjaunināts"
 msgid "Image"
 msgstr "Tēls"
 
-#: src/AutoUpdateModal.jsx:119 src/util.tsx:44
+#: src/AutoUpdateModal.jsx:119 src/util.tsx:43
 msgid "Error"
 msgstr "Kļūda"
 
@@ -541,11 +555,11 @@ msgstr "Atjaunināt"
 msgid "Close"
 msgstr "Aizvērt"
 
-#: src/ContainerTerminal.jsx:250
+#: src/ContainerTerminal.jsx:248
 msgid "Container is not running"
 msgstr "Konteiners nedarbojas"
 
-#: src/ContainerTerminal.jsx:254
+#: src/ContainerTerminal.jsx:252
 msgid "Error occurred while connecting console"
 msgstr "Savienojot konsoli, radās kļūda"
 
@@ -605,15 +619,15 @@ msgstr "Pārdēvēt konteineru $0"
 msgid "user"
 msgstr "lietotājs"
 
-#: src/app.jsx:703 src/ImageRunModal.jsx:855
+#: src/app.jsx:702 src/ImageRunModal.jsx:855
 msgid "User"
 msgstr "Lietotājs"
 
-#: src/app.jsx:855
+#: src/app.jsx:846
 msgid "Podman service failed"
 msgstr "Podman pakalpojums neizdevās"
 
-#: src/app.jsx:859
+#: src/app.jsx:850
 msgid "Troubleshoot"
 msgstr "Problēmu novēršana"
 
@@ -710,27 +724,27 @@ msgstr "Birka"
 msgid "Download"
 msgstr "Lejupielādēt"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ContainerDetails.jsx:18
+#: src/util.tsx:40 src/util.tsx:43 src/ContainerDetails.jsx:18
 msgid "Exited"
 msgstr "Beidzis darbu"
 
-#: src/util.tsx:41 src/util.tsx:44
+#: src/util.tsx:40 src/util.tsx:43
 msgid "Paused"
 msgstr "Pauzēts"
 
-#: src/util.tsx:41 src/util.tsx:44
+#: src/util.tsx:40 src/util.tsx:43
 msgid "Stopped"
 msgstr "Apturēts"
 
-#: src/util.tsx:41
+#: src/util.tsx:40
 msgid "Removing"
 msgstr "Noņem"
 
-#: src/util.tsx:41
+#: src/util.tsx:40
 msgid "Configured"
 msgstr "Konfigurēts"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ImageUsedBy.jsx:37
+#: src/util.tsx:40 src/util.tsx:43 src/ImageUsedBy.jsx:37
 msgid "Running"
 msgstr "Darbojas"
 
@@ -773,6 +787,10 @@ msgstr "Privāts"
 #: src/ContainerHeader.tsx:46
 msgid "Type to filter…"
 msgstr "Rakstiet, lai filtrētu…"
+
+#: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:35 src/Images.jsx:192
+msgid "ID"
+msgstr "ID"
 
 #: src/ImageHistory.jsx:34
 msgid "Created by"
@@ -879,19 +897,19 @@ msgstr "Kļūdas ziņojums"
 msgid "Failed to restore container $0"
 msgstr "Neizdevās atjaunot konteineru $0"
 
-#: src/ContainerRestoreModal.jsx:49
+#: src/ContainerRestoreModal.jsx:50
 msgid "Restore container $0"
 msgstr "Atjaunot konteineru $0"
 
-#: src/ContainerRestoreModal.jsx:54
+#: src/ContainerRestoreModal.jsx:55
 msgid "Restore with established TCP connections"
 msgstr "Atjaunot ar izveidotajiem TCP savienojumiem"
 
-#: src/ContainerRestoreModal.jsx:57
+#: src/ContainerRestoreModal.jsx:58
 msgid "Ignore IP address if set statically"
 msgstr "Ignorēt IP adresi, ja tā iestatīta statiski"
 
-#: src/ContainerRestoreModal.jsx:60
+#: src/ContainerRestoreModal.jsx:61
 msgid "Ignore MAC address if set statically"
 msgstr "Ignorēt MAC adresi, ja tā iestatīta statiski"
 
@@ -936,16 +954,16 @@ msgstr "Docker formāts noder, koplietojot tēlu ar Docker vai Moby Engine"
 msgid "Use legacy Docker format"
 msgstr "Izmantot mantoto Docker formātu"
 
-#: src/ContainerCommitModal.jsx:142
+#: src/ContainerCommitModal.jsx:143
 msgid "Commit container"
 msgstr "Iesniegt konteineru"
 
-#: src/ContainerCommitModal.jsx:143
+#: src/ContainerCommitModal.jsx:144
 msgid "Create a new image based on the current state of the $0 container."
 msgstr ""
 "Izveidot jaunu tēlu, pamatojoties uz konteinera $0 pašreizējo stāvokli."
 
-#: src/ContainerCommitModal.jsx:161
+#: src/ContainerCommitModal.jsx:162
 msgid "Force commit"
 msgstr "Piespiedu iesniegšana"
 
@@ -1290,6 +1308,10 @@ msgstr "Neviens konteiners neizmanto šo tēlu"
 msgid "Loading logs..."
 msgstr "Ielādē žurnālus..."
 
+#: src/ContainerLogs.jsx:151
+msgid "Streaming disconnected"
+msgstr ""
+
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
 msgstr "Neizdevās piespiedu kārtā noņemt tēlu $0"
@@ -1333,10 +1355,6 @@ msgstr "Konteinera dzēšana izdzēsīs visus tā datus."
 #: src/ContainerDetails.jsx:16
 msgid "Up since:"
 msgstr "Darbojas kopš:"
-
-#: src/ContainerDetails.jsx:35 src/Images.jsx:192
-msgid "ID"
-msgstr "ID"
 
 #: src/ContainerDetails.jsx:50
 msgid "systemd service"

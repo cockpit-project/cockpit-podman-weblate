@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 17:15+0000\n"
+"POT-Creation-Date: 2026-12-13 16:39+0000\n"
 "PO-Revision-Date: 2026-10-06 14:17+0000\n"
 "Last-Translator: Kung Kun <kun17.kung317@silomails.com>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
@@ -24,38 +24,38 @@ msgstr ""
 msgid "Failed to checkpoint container $0"
 msgstr "为容器 $0 创建检查点失败"
 
-#: src/ContainerCheckpointModal.jsx:46
+#: src/ContainerCheckpointModal.jsx:47
 msgid "Checkpoint container $0"
 msgstr "为容器 $0 创建检查点"
 
-#: src/ContainerCheckpointModal.jsx:49 src/ContainerRestoreModal.jsx:52
+#: src/ContainerCheckpointModal.jsx:50 src/ContainerRestoreModal.jsx:53
 msgid "Keep all temporary checkpoint files"
 msgstr "保留所有临时检查点文件"
 
-#: src/ContainerCheckpointModal.jsx:51
+#: src/ContainerCheckpointModal.jsx:52
 msgid "Leave running after writing checkpoint to disk"
 msgstr "在将检查点写入磁盘后保持运行"
 
-#: src/ContainerCheckpointModal.jsx:54
+#: src/ContainerCheckpointModal.jsx:55
 msgid "Support preserving established TCP connections"
 msgstr "支持保留已建立的 TCP 连接"
 
-#: src/ContainerCheckpointModal.jsx:63 src/Containers.jsx:246
+#: src/ContainerCheckpointModal.jsx:64 src/Containers.jsx:246
 msgid "Checkpoint"
 msgstr "检查点"
 
-#: src/ContainerCheckpointModal.jsx:67 src/PruneUnusedContainersModal.jsx:112
+#: src/ContainerCheckpointModal.jsx:68 src/PruneUnusedContainersModal.jsx:112
 #: src/ForceRemoveModal.jsx:34 src/ContainerRenameModal.jsx:100
 #: src/ImageSearchModal.jsx:226 src/PodActions.jsx:72
-#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:73
-#: src/ContainerCommitModal.jsx:167 src/ImageRunModal.jsx:1233
+#: src/PodCreateModal.jsx:223 src/ContainerRestoreModal.jsx:74
+#: src/ContainerCommitModal.jsx:168 src/ImageRunModal.jsx:1233
 #: src/ImageDeleteModal.jsx:126 src/ContainerDeleteModal.jsx:44
 #: src/PruneUnusedImagesModal.jsx:113
 msgid "Cancel"
 msgstr "取消"
 
 #: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
-#: src/app.jsx:690 src/Images.jsx:145
+#: src/app.jsx:689 src/Images.jsx:145
 msgid "system"
 msgstr "系统"
 
@@ -73,7 +73,7 @@ msgstr "删除未使用的容器失败"
 msgid "Name"
 msgstr "名称"
 
-#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:41 src/util.tsx:44
+#: src/PruneUnusedContainersModal.jsx:69 src/util.tsx:40 src/util.tsx:43
 #: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:81 src/Images.jsx:191
 msgid "Created"
 msgstr "已创建"
@@ -152,7 +152,7 @@ msgid "Stop"
 msgstr "停止"
 
 #: src/Containers.jsx:199 src/Containers.jsx:214 src/ContainerHealthLogs.jsx:30
-#: src/util.tsx:41 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
+#: src/util.tsx:40 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
 msgid "Restart"
 msgstr "重启"
 
@@ -177,11 +177,11 @@ msgstr "继续"
 msgid "Start"
 msgstr "启动"
 
-#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:69
+#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:70
 msgid "Restore"
 msgstr "恢复"
 
-#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:154
+#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:155
 msgid "Commit"
 msgstr "提交"
 
@@ -336,6 +336,12 @@ msgstr "创建容器"
 msgid "Containers"
 msgstr "容器"
 
+#: src/Containers.jsx:1014
+#, fuzzy
+#| msgid "Container port"
+msgid "Containers of pod $0"
+msgstr "容器端口"
+
 #: src/Containers.jsx:1030
 msgid "Create container in pod"
 msgstr "在 pod 中创建容器"
@@ -370,6 +376,14 @@ msgid ""
 "all IPs on the host."
 msgstr ""
 "若主机IP被设为 0.0.0.0 或完全未被设置，该端口将被绑定至主机上所有的IP地址。"
+
+#: src/PublishPort.jsx:63 src/PublishPort.jsx:84 src/ImageRunModal.jsx:867
+#: src/ImageRunModal.jsx:892 src/ImageRunModal.jsx:978
+#: src/ImageRunModal.jsx:1008 src/ImageRunModal.jsx:1097
+#: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
+#: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
+msgid "More info"
+msgstr ""
 
 #: src/PublishPort.jsx:78
 msgid "Host port"
@@ -499,7 +513,7 @@ msgstr ""
 msgid "Image"
 msgstr "镜像"
 
-#: src/AutoUpdateModal.jsx:119 src/util.tsx:44
+#: src/AutoUpdateModal.jsx:119 src/util.tsx:43
 msgid "Error"
 msgstr "错误"
 
@@ -541,11 +555,11 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: src/ContainerTerminal.jsx:250
+#: src/ContainerTerminal.jsx:248
 msgid "Container is not running"
 msgstr "容器未运行"
 
-#: src/ContainerTerminal.jsx:254
+#: src/ContainerTerminal.jsx:252
 msgid "Error occurred while connecting console"
 msgstr "连接到控制台时出现错误"
 
@@ -603,15 +617,15 @@ msgstr "重命名容器 $0"
 msgid "user"
 msgstr "用户"
 
-#: src/app.jsx:703 src/ImageRunModal.jsx:855
+#: src/app.jsx:702 src/ImageRunModal.jsx:855
 msgid "User"
 msgstr "用户"
 
-#: src/app.jsx:855
+#: src/app.jsx:846
 msgid "Podman service failed"
 msgstr "Podman 服务失败"
 
-#: src/app.jsx:859
+#: src/app.jsx:850
 msgid "Troubleshoot"
 msgstr "故障排除"
 
@@ -708,27 +722,27 @@ msgstr "标签"
 msgid "Download"
 msgstr "下载"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ContainerDetails.jsx:18
+#: src/util.tsx:40 src/util.tsx:43 src/ContainerDetails.jsx:18
 msgid "Exited"
 msgstr "已退出"
 
-#: src/util.tsx:41 src/util.tsx:44
+#: src/util.tsx:40 src/util.tsx:43
 msgid "Paused"
 msgstr "已暂停"
 
-#: src/util.tsx:41 src/util.tsx:44
+#: src/util.tsx:40 src/util.tsx:43
 msgid "Stopped"
 msgstr "已停止"
 
-#: src/util.tsx:41
+#: src/util.tsx:40
 msgid "Removing"
 msgstr "删除"
 
-#: src/util.tsx:41
+#: src/util.tsx:40
 msgid "Configured"
 msgstr "已配置"
 
-#: src/util.tsx:41 src/util.tsx:44 src/ImageUsedBy.jsx:37
+#: src/util.tsx:40 src/util.tsx:43 src/ImageUsedBy.jsx:37
 msgid "Running"
 msgstr "正在运行"
 
@@ -771,6 +785,10 @@ msgstr "私有"
 #: src/ContainerHeader.tsx:46
 msgid "Type to filter…"
 msgstr "输入筛选条件……"
+
+#: src/ImageHistory.jsx:34 src/ContainerDetails.jsx:35 src/Images.jsx:192
+msgid "ID"
+msgstr "ID"
 
 #: src/ImageHistory.jsx:34
 msgid "Created by"
@@ -877,19 +895,19 @@ msgstr "错误信息"
 msgid "Failed to restore container $0"
 msgstr "恢复容器 $0 失败"
 
-#: src/ContainerRestoreModal.jsx:49
+#: src/ContainerRestoreModal.jsx:50
 msgid "Restore container $0"
 msgstr "恢复容器 $0"
 
-#: src/ContainerRestoreModal.jsx:54
+#: src/ContainerRestoreModal.jsx:55
 msgid "Restore with established TCP connections"
 msgstr "使用已建立的 TCP 连接恢复"
 
-#: src/ContainerRestoreModal.jsx:57
+#: src/ContainerRestoreModal.jsx:58
 msgid "Ignore IP address if set statically"
 msgstr "如果以静态方式设置，则忽略 IP 地址"
 
-#: src/ContainerRestoreModal.jsx:60
+#: src/ContainerRestoreModal.jsx:61
 msgid "Ignore MAC address if set statically"
 msgstr "忽略被静态设定的 MAC 地址"
 
@@ -934,15 +952,15 @@ msgstr "当与 Docker 或 Moby Engine 共享镜像时，Docker 格式非常有�
 msgid "Use legacy Docker format"
 msgstr "使用旧版 Docker 格式"
 
-#: src/ContainerCommitModal.jsx:142
+#: src/ContainerCommitModal.jsx:143
 msgid "Commit container"
 msgstr "提交容器"
 
-#: src/ContainerCommitModal.jsx:143
+#: src/ContainerCommitModal.jsx:144
 msgid "Create a new image based on the current state of the $0 container."
 msgstr "根据 $0 容器的当前状态创建一个新镜像。"
 
-#: src/ContainerCommitModal.jsx:161
+#: src/ContainerCommitModal.jsx:162
 msgid "Force commit"
 msgstr "强制提交"
 
@@ -1278,6 +1296,10 @@ msgstr "没有使用该镜像的容器"
 msgid "Loading logs..."
 msgstr "正在加载日志..."
 
+#: src/ContainerLogs.jsx:151
+msgid "Streaming disconnected"
+msgstr ""
+
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
 msgstr "强制删除镜像失败 $0"
@@ -1321,10 +1343,6 @@ msgstr "删除容器会清空其中的全部数据。"
 #: src/ContainerDetails.jsx:16
 msgid "Up since:"
 msgstr "运行时间:"
-
-#: src/ContainerDetails.jsx:35 src/Images.jsx:192
-msgid "ID"
-msgstr "ID"
 
 #: src/ContainerDetails.jsx:50
 msgid "systemd service"
