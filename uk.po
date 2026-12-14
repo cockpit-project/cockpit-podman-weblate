@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-13 16:39+0000\n"
-"PO-Revision-Date: 2026-03-06 10:58+0000\n"
+"PO-Revision-Date: 2026-12-14 20:18+0000\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/"
 "cockpit/cockpit-podman/uk/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.16.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -206,7 +206,7 @@ msgstr "Перевіряємо працездатність"
 
 #: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
 msgid "Auto update"
-msgstr ""
+msgstr "Автоматичне оновлення"
 
 #: src/Containers.jsx:356
 msgid "Terminal not available"
@@ -339,10 +339,8 @@ msgid "Containers"
 msgstr "Контейнери"
 
 #: src/Containers.jsx:1014
-#, fuzzy
-#| msgid "Container port"
 msgid "Containers of pod $0"
-msgstr "Порт контейнера"
+msgstr "Контейнери $0"
 
 #: src/Containers.jsx:1030
 msgid "Create container in pod"
@@ -386,7 +384,7 @@ msgstr ""
 #: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
 #: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
 msgid "More info"
-msgstr ""
+msgstr "Докладніше"
 
 #: src/PublishPort.jsx:78
 msgid "Host port"
@@ -495,25 +493,23 @@ msgstr "Не вдалося запустити перевірку працезд
 
 #: src/AutoUpdateModal.jsx:26
 msgid "Failed"
-msgstr ""
+msgstr "Помилка"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
-msgstr ""
+msgstr "Відновлено попередню версію"
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
-msgstr ""
+msgstr "Оновлено"
 
 #: src/AutoUpdateModal.jsx:29
-#, fuzzy
-#| msgid "not available"
 msgid "Update available"
-msgstr "не доступне"
+msgstr "Доступне оновлення"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
-msgstr ""
+msgstr "Актуально"
 
 #: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
 #: src/ContainerDetails.jsx:39 src/Images.jsx:189
@@ -535,32 +531,28 @@ msgid "User:"
 msgstr "Користувач:"
 
 #: src/AutoUpdateModal.jsx:137
-#, fuzzy
-#| msgid "Loading..."
 msgid "Updating..."
-msgstr "Завантаження…"
+msgstr "Оновлення…"
 
 #: src/AutoUpdateModal.jsx:145
-#, fuzzy
-#| msgid "No containers"
 msgid "No auto-update containers"
-msgstr "Немає контейнерів"
+msgstr "Немає автоматично оновлюваних контейнерів"
 
 #: src/AutoUpdateModal.jsx:146
 msgid "There are no containers with an auto-update configuration."
-msgstr ""
+msgstr "Немає контейнерів з налаштуваннями автоматичного оновлення."
 
 #: src/AutoUpdateModal.jsx:147
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Пошук оновлень…"
 
 #: src/AutoUpdateModal.jsx:154
 msgid "Update"
-msgstr ""
+msgstr "Оновити"
 
 #: src/AutoUpdateModal.jsx:160
 msgid "Close"
-msgstr ""
+msgstr "Закрити"
 
 #: src/ContainerTerminal.jsx:248
 msgid "Container is not running"
@@ -1318,7 +1310,7 @@ msgstr "Завантаження журналу…"
 
 #: src/ContainerLogs.jsx:151
 msgid "Streaming disconnected"
-msgstr ""
+msgstr "Потокове передавання даних від'єднано"
 
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
