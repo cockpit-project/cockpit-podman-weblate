@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-13 16:39+0000\n"
-"PO-Revision-Date: 2026-12-04 20:18+0000\n"
+"PO-Revision-Date: 2026-12-14 20:18+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/"
 "cockpit/cockpit-podman/ro/>\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -346,10 +346,8 @@ msgid "Containers"
 msgstr "Containere"
 
 #: src/Containers.jsx:1014
-#, fuzzy
-#| msgid "Container port"
 msgid "Containers of pod $0"
-msgstr "Portul containerului"
+msgstr "Containerele capsulei „pod” $0"
 
 #: src/Containers.jsx:1030
 msgid "Create container in pod"
@@ -393,7 +391,7 @@ msgstr ""
 #: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
 #: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
 msgid "More info"
-msgstr ""
+msgstr "Mai multe informații"
 
 #: src/PublishPort.jsx:78
 msgid "Host port"
@@ -1321,7 +1319,7 @@ msgstr "Se încarcă jurnalele..."
 
 #: src/ContainerLogs.jsx:151
 msgid "Streaming disconnected"
-msgstr ""
+msgstr "Sursa fluxului de date s-a deconectat"
 
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
