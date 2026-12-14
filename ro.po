@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 16:39+0000\n"
+"POT-Creation-Date: 2026-12-14 18:06+0000\n"
 "PO-Revision-Date: 2026-12-14 20:18+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/"
@@ -47,7 +47,7 @@ msgstr "Lasă rularea să continue după scrierea punctului de control pe disc"
 msgid "Support preserving established TCP connections"
 msgstr "Suport pentru menținerea conexiunilor TCP stabilite"
 
-#: src/ContainerCheckpointModal.jsx:64 src/Containers.jsx:246
+#: src/ContainerCheckpointModal.jsx:64 src/Containers.jsx:247
 msgid "Checkpoint"
 msgstr "Punct de control"
 
@@ -61,12 +61,12 @@ msgstr "Punct de control"
 msgid "Cancel"
 msgstr "Anulează"
 
-#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519 src/app.jsx:51
+#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:520 src/app.jsx:51
 #: src/app.jsx:689 src/Images.jsx:145
 msgid "system"
 msgstr "sistem"
 
-#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:519
+#: src/PruneUnusedContainersModal.jsx:35 src/Containers.jsx:520
 #: src/Images.jsx:145
 msgid "user:"
 msgstr "utilizator:"
@@ -85,14 +85,14 @@ msgstr "Nume"
 msgid "Created"
 msgstr "Creat"
 
-#: src/PruneUnusedContainersModal.jsx:75 src/Containers.jsx:772
+#: src/PruneUnusedContainersModal.jsx:75 src/Containers.jsx:773
 #: src/AutoUpdateModal.jsx:121 src/ImageSearchModal.jsx:147
 #: src/ContainerHeader.tsx:32 src/PodCreateModal.jsx:171
 #: src/ImageRunModal.jsx:831 src/Images.jsx:190
 msgid "Owner"
 msgstr "Proprietar"
 
-#: src/PruneUnusedContainersModal.jsx:94 src/Containers.jsx:341
+#: src/PruneUnusedContainersModal.jsx:94 src/Containers.jsx:342
 msgid "Prune unused containers"
 msgstr "Elimină containerele neutilizate"
 
@@ -109,251 +109,251 @@ msgstr "Se elimină containerele"
 msgid "Prune"
 msgstr "Eliminare"
 
-#: src/Containers.jsx:63
+#: src/Containers.jsx:64
 msgid "Failed to force remove container $0"
 msgstr "Eliminarea forțată a containerului $0 a eșuat"
 
-#: src/Containers.jsx:73
+#: src/Containers.jsx:74
 msgid "Deleting a running container will erase all data in it."
 msgstr ""
 "Ștergerea unui container care rulează va șterge toate datele din acesta."
 
-#: src/Containers.jsx:88
+#: src/Containers.jsx:89
 msgid "Failed to stop container $0"
 msgstr "Oprirea containerului $0 a eșuat"
 
-#: src/Containers.jsx:97
+#: src/Containers.jsx:98
 msgid "Failed to stop quadlet $0"
 msgstr "Nu s-a reușit oprirea quadlet-ului $0"
 
-#: src/Containers.jsx:106
+#: src/Containers.jsx:107
 msgid "Failed to start quadlet $0"
 msgstr "Nu s-a reușit pornirea quadlet-ului $0"
 
-#: src/Containers.jsx:112
+#: src/Containers.jsx:113
 msgid "Failed to start container $0"
 msgstr "Pornirea containerului $0 a eșuat"
 
-#: src/Containers.jsx:121
+#: src/Containers.jsx:122
 msgid "Failed to resume container $0"
 msgstr "Reluarea containerului $0 a eșuat"
 
-#: src/Containers.jsx:129
+#: src/Containers.jsx:130
 msgid "Failed to pause container $0"
 msgstr "Punerea în pauză a containerului $0 a eșuat"
 
-#: src/Containers.jsx:147
+#: src/Containers.jsx:148
 msgid "Failed to restart container $0"
 msgstr "Repornirea containerului $0 a eșuat"
 
-#: src/Containers.jsx:155
+#: src/Containers.jsx:156
 msgid "Failed to restart quadlet $0"
 msgstr "Nu s-a reușit repornirea quadlet-ului $0"
 
-#: src/Containers.jsx:183 src/ContainerRenameModal.jsx:95
+#: src/Containers.jsx:184 src/ContainerRenameModal.jsx:95
 msgid "Rename"
 msgstr "Redenumește"
 
-#: src/Containers.jsx:195 src/Containers.jsx:206 src/ContainerHealthLogs.jsx:31
+#: src/Containers.jsx:196 src/Containers.jsx:207 src/ContainerHealthLogs.jsx:31
 #: src/PodActions.jsx:137 src/ImageRunModal.jsx:64
 msgid "Stop"
 msgstr "Stop"
 
-#: src/Containers.jsx:199 src/Containers.jsx:214 src/ContainerHealthLogs.jsx:30
+#: src/Containers.jsx:200 src/Containers.jsx:215 src/ContainerHealthLogs.jsx:30
 #: src/util.tsx:40 src/PodActions.jsx:152 src/ImageRunModal.jsx:63
 msgid "Restart"
 msgstr "Repornește"
 
-#: src/Containers.jsx:210 src/ContainerHealthLogs.jsx:32 src/PodActions.jsx:145
+#: src/Containers.jsx:211 src/ContainerHealthLogs.jsx:32 src/PodActions.jsx:145
 #: src/ImageRunModal.jsx:65
 msgid "Force stop"
 msgstr "Forțează oprirea"
 
-#: src/Containers.jsx:218 src/PodActions.jsx:160
+#: src/Containers.jsx:219 src/PodActions.jsx:160
 msgid "Force restart"
 msgstr "Forțează repornirea"
 
-#: src/Containers.jsx:226 src/PodActions.jsx:199
+#: src/Containers.jsx:227 src/PodActions.jsx:199
 msgid "Pause"
 msgstr "Pauză"
 
-#: src/Containers.jsx:233 src/PodActions.jsx:184
+#: src/Containers.jsx:234 src/PodActions.jsx:184
 msgid "Resume"
 msgstr "Reluare"
 
-#: src/Containers.jsx:256 src/PodActions.jsx:169
+#: src/Containers.jsx:257 src/PodActions.jsx:169
 msgid "Start"
 msgstr "Pornire"
 
-#: src/Containers.jsx:267 src/ContainerRestoreModal.jsx:70
+#: src/Containers.jsx:268 src/ContainerRestoreModal.jsx:70
 msgid "Restore"
 msgstr "Restaurare"
 
-#: src/Containers.jsx:282 src/ContainerCommitModal.jsx:155
+#: src/Containers.jsx:283 src/ContainerCommitModal.jsx:155
 msgid "Commit"
 msgstr "Validare"
 
-#: src/Containers.jsx:291 src/PodActions.jsx:68 src/PodActions.jsx:215
+#: src/Containers.jsx:292 src/PodActions.jsx:68 src/PodActions.jsx:215
 #: src/ContainerDeleteModal.jsx:43 src/Images.jsx:459
 msgid "Delete"
 msgstr "Șterge"
 
-#: src/Containers.jsx:313
+#: src/Containers.jsx:314
 msgid "Healthy"
 msgstr "Funcționare excelentă"
 
-#: src/Containers.jsx:315
+#: src/Containers.jsx:316
 msgid "Unhealthy"
 msgstr "Funcționare defectuoasă"
 
-#: src/Containers.jsx:317
+#: src/Containers.jsx:318
 msgid "Checking health"
 msgstr "Verificarea stării de funcționare"
 
-#: src/Containers.jsx:331 src/AutoUpdateModal.jsx:116
+#: src/Containers.jsx:332 src/AutoUpdateModal.jsx:116
 msgid "Auto update"
 msgstr "Actualizare automată"
 
-#: src/Containers.jsx:356
+#: src/Containers.jsx:357
 msgid "Terminal not available"
 msgstr "Terminalul nu este disponibil"
 
-#: src/Containers.jsx:356
+#: src/Containers.jsx:357
 msgid "This browser does not support WebGL2."
 msgstr "Acest navigator nu are suport pentru WebGL2."
 
-#: src/Containers.jsx:361
+#: src/Containers.jsx:362
 msgid "View $0 logs"
 msgstr "Vizualizare $0 jurnale"
 
-#: src/Containers.jsx:456 src/Containers.jsx:457
+#: src/Containers.jsx:457 src/Containers.jsx:458
 msgid "not available"
 msgstr "nu este disponibilă"
 
-#: src/Containers.jsx:456 src/Containers.jsx:457
+#: src/Containers.jsx:457 src/Containers.jsx:458
 msgid "n/a"
 msgstr "n/d"
 
 #
-#: src/Containers.jsx:477
+#: src/Containers.jsx:478
 msgid "$0% of $1 limit"
 msgstr "$0% din limita de $1"
 
-#: src/Containers.jsx:493 src/Containers.jsx:1051
+#: src/Containers.jsx:494 src/Containers.jsx:1052
 msgid "service"
 msgstr "serviciu"
 
-#: src/Containers.jsx:544 src/ImageRunModal.jsx:828 src/Images.jsx:161
+#: src/Containers.jsx:545 src/ImageRunModal.jsx:828 src/Images.jsx:161
 msgid "Details"
 msgstr "Detalii"
 
-#: src/Containers.jsx:551 src/ImageRunModal.jsx:1043
+#: src/Containers.jsx:552 src/ImageRunModal.jsx:1043
 msgid "Integration"
 msgstr "Integrare"
 
-#: src/Containers.jsx:556 src/ContainerHealthLogs.jsx:92
+#: src/Containers.jsx:557 src/ContainerHealthLogs.jsx:92
 msgid "Logs"
 msgstr "Jurnale"
 
-#: src/Containers.jsx:570
+#: src/Containers.jsx:571
 msgid "Console"
 msgstr "Consolă"
 
-#: src/Containers.jsx:588 src/ImageRunModal.jsx:1084
+#: src/Containers.jsx:589 src/ImageRunModal.jsx:1084
 msgid "Health check"
 msgstr "Verificarea stării de funcționare"
 
-#: src/Containers.jsx:652 src/Containers.jsx:655 src/Containers.jsx:773
+#: src/Containers.jsx:653 src/Containers.jsx:656 src/Containers.jsx:774
 msgid "CPU"
 msgstr "CPU"
 
-#: src/Containers.jsx:659 src/Containers.jsx:662 src/Containers.jsx:774
+#: src/Containers.jsx:660 src/Containers.jsx:663 src/Containers.jsx:775
 msgid "Memory"
 msgstr "Memorie"
 
-#: src/Containers.jsx:670
+#: src/Containers.jsx:671
 msgid "Click to see published ports"
 msgstr "Faceți clic cu butonul mausului pentru a vedea porturile publicate"
 
-#: src/Containers.jsx:679
+#: src/Containers.jsx:680
 msgid "ports"
 msgstr "porturi"
 
-#: src/Containers.jsx:685
+#: src/Containers.jsx:686
 msgid "Click to see volumes"
 msgstr "Faceți clic cu butonul mausului pentru a vedea volumele"
 
-#: src/Containers.jsx:694
+#: src/Containers.jsx:695
 msgid "volumes"
 msgstr "volume"
 
-#: src/Containers.jsx:771 src/AutoUpdateModal.jsx:105
+#: src/Containers.jsx:772 src/AutoUpdateModal.jsx:105
 msgid "Container"
 msgstr "Container"
 
-#: src/Containers.jsx:775 src/ContainerDetails.jsx:86
+#: src/Containers.jsx:776 src/ContainerDetails.jsx:86
 msgid "State"
 msgstr "Stare"
 
-#: src/Containers.jsx:776
+#: src/Containers.jsx:777
 msgid "Actions"
 msgstr "Acțiuni"
 
-#: src/Containers.jsx:784
+#: src/Containers.jsx:785
 msgid "No containers"
 msgstr "Niciun container"
 
-#: src/Containers.jsx:785
+#: src/Containers.jsx:786
 msgid "No containers in this pod"
 msgstr "Nu există containere în această capsulă"
 
-#: src/Containers.jsx:787 src/ImageUsedBy.jsx:15 src/Images.jsx:198
+#: src/Containers.jsx:788 src/ImageUsedBy.jsx:15 src/Images.jsx:198
 msgid "Loading..."
 msgstr "Se încarcă…"
 
-#: src/Containers.jsx:789
+#: src/Containers.jsx:790
 msgid "No containers that match the current filter"
 msgstr "Nu există containere care să corespundă filtrului actual"
 
-#: src/Containers.jsx:791
+#: src/Containers.jsx:792
 msgid "No running containers"
 msgstr "Nu există containere în execuție"
 
-#: src/Containers.jsx:920
+#: src/Containers.jsx:921
 msgid "Show"
 msgstr "Afișează"
 
-#: src/Containers.jsx:924 src/ContainerHeader.tsx:39 src/ImageRunModal.jsx:769
+#: src/Containers.jsx:925 src/ContainerHeader.tsx:39 src/ImageRunModal.jsx:769
 #: src/ImageDeleteModal.jsx:105
 msgid "All"
 msgstr "Toate"
 
-#: src/Containers.jsx:925
+#: src/Containers.jsx:926
 msgid "Only running"
 msgstr "Doar cele în execuție"
 
-#: src/Containers.jsx:933 src/PodCreateModal.jsx:212
+#: src/Containers.jsx:934 src/PodCreateModal.jsx:212
 msgid "Create pod"
 msgstr "Creează capsulă „pod”"
 
-#: src/Containers.jsx:941 src/ImageRunModal.jsx:1219 src/Images.jsx:439
+#: src/Containers.jsx:942 src/ImageRunModal.jsx:1219 src/Images.jsx:439
 #: src/Images.jsx:448
 msgid "Create container"
 msgstr "Creează container"
 
-#: src/Containers.jsx:978 src/Containers.jsx:984 src/Containers.jsx:1019
+#: src/Containers.jsx:979 src/Containers.jsx:985 src/Containers.jsx:1020
 msgid "Containers"
 msgstr "Containere"
 
-#: src/Containers.jsx:1014
+#: src/Containers.jsx:1015
 msgid "Containers of pod $0"
 msgstr "Containerele capsulei „pod” $0"
 
-#: src/Containers.jsx:1030
+#: src/Containers.jsx:1031
 msgid "Create container in pod"
 msgstr "Creează container în capsulă „pod”"
 
-#: src/Containers.jsx:1050
+#: src/Containers.jsx:1051
 msgid "pod"
 msgstr "capsulă „pod”"
 
