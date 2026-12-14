@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-13 16:39+0000\n"
-"PO-Revision-Date: 2026-12-04 20:18+0000\n"
+"PO-Revision-Date: 2026-12-14 20:18+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://translate.fedoraproject.org/projects/"
 "cockpit/cockpit-podman/ka/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -337,10 +337,8 @@ msgid "Containers"
 msgstr "კონტეინერები"
 
 #: src/Containers.jsx:1014
-#, fuzzy
-#| msgid "Container port"
 msgid "Containers of pod $0"
-msgstr "კონტეინერის პორტი"
+msgstr "კონტეინერის პოდისთვის $0"
 
 #: src/Containers.jsx:1030
 msgid "Create container in pod"
@@ -384,7 +382,7 @@ msgstr ""
 #: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
 #: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
 msgid "More info"
-msgstr ""
+msgstr "მეტი ინფორმაცია"
 
 #: src/PublishPort.jsx:78
 msgid "Host port"
@@ -1309,7 +1307,7 @@ msgstr "ჟურნალის ჩატვირთვა..."
 
 #: src/ContainerLogs.jsx:151
 msgid "Streaming disconnected"
-msgstr ""
+msgstr "სტრიმინგი გათითიშა"
 
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
