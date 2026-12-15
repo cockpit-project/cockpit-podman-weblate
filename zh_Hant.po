@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 18:06+0000\n"
-"PO-Revision-Date: 2026-12-08 05:18+0000\n"
+"PO-Revision-Date: 2026-12-15 09:10+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.fedoraproject.org/projects/cockpit/cockpit-podman/zh_Hant/>\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -344,10 +344,8 @@ msgid "Containers"
 msgstr "容器"
 
 #: src/Containers.jsx:1015
-#, fuzzy
-#| msgid "Container port"
 msgid "Containers of pod $0"
-msgstr "容器通訊埠"
+msgstr "$0 個 pod 的容器"
 
 #: src/Containers.jsx:1031
 msgid "Create container in pod"
@@ -390,7 +388,7 @@ msgstr ""
 #: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
 #: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
 msgid "More info"
-msgstr ""
+msgstr "更多資訊"
 
 #: src/PublishPort.jsx:78
 msgid "Host port"
@@ -506,10 +504,8 @@ msgid "Updated"
 msgstr "已更新"
 
 #: src/AutoUpdateModal.jsx:29
-#, fuzzy
-#| msgid "not available"
 msgid "Update available"
-msgstr "不提供"
+msgstr "有更新可用"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
@@ -535,16 +531,12 @@ msgid "User:"
 msgstr "使用者:"
 
 #: src/AutoUpdateModal.jsx:137
-#, fuzzy
-#| msgid "Loading..."
 msgid "Updating..."
-msgstr "正在載入中..."
+msgstr "正在更新中..."
 
 #: src/AutoUpdateModal.jsx:145
-#, fuzzy
-#| msgid "No containers"
 msgid "No auto-update containers"
-msgstr "無容器"
+msgstr "不自動更新容器"
 
 #: src/AutoUpdateModal.jsx:146
 msgid "There are no containers with an auto-update configuration."
@@ -1305,7 +1297,7 @@ msgstr "正在載入記錄檔中..."
 
 #: src/ContainerLogs.jsx:151
 msgid "Streaming disconnected"
-msgstr ""
+msgstr "串流已斷線"
 
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
