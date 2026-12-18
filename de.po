@@ -6,8 +6,9 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 18:06+0000\n"
-"PO-Revision-Date: 2026-06-07 08:02+0000\n"
-"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
+"PO-Revision-Date: 2026-12-18 08:32+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/de/>\n"
 "Language: de\n"
@@ -15,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/ContainerCheckpointModal.jsx:33
 msgid "Failed to checkpoint container $0"
@@ -384,7 +385,7 @@ msgstr ""
 #: src/ImageRunModal.jsx:1120 src/ImageRunModal.jsx:1143
 #: src/ImageRunModal.jsx:1166 src/ImageRunModal.jsx:1186
 msgid "More info"
-msgstr ""
+msgstr "Weitere Infos"
 
 #: src/PublishPort.jsx:78
 msgid "Host port"
@@ -492,7 +493,7 @@ msgstr "Gesundheitsprüfung fehlgeschlagen"
 
 #: src/AutoUpdateModal.jsx:26
 msgid "Failed"
-msgstr ""
+msgstr "Fehlgeschlagen"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
@@ -500,13 +501,11 @@ msgstr ""
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
-msgstr ""
+msgstr "Aktualisiert"
 
 #: src/AutoUpdateModal.jsx:29
-#, fuzzy
-#| msgid "not available"
 msgid "Update available"
-msgstr "nicht verfügbar"
+msgstr "Updates verfügbar"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
@@ -557,7 +556,7 @@ msgstr ""
 
 #: src/AutoUpdateModal.jsx:160
 msgid "Close"
-msgstr ""
+msgstr "Schließen"
 
 #: src/ContainerTerminal.jsx:248
 msgid "Container is not running"
