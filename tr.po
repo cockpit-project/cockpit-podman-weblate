@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 08:51+0000\n"
-"PO-Revision-Date: 2026-12-14 20:18+0000\n"
+"PO-Revision-Date: 2026-12-19 03:09+0000\n"
 "Last-Translator: Burak Yavuz <hitowerdigit@hotmail.com>\n"
 "Language-Team: Turkish <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/tr/>\n"
@@ -1303,7 +1303,7 @@ msgstr "UDP"
 #: src/PublishPort.jsx:128
 msgctxt "port protocol"
 msgid "Both"
-msgstr ""
+msgstr "Her ikisi"
 
 #: src/Containers.jsx:64
 msgid "Failed to force remove container $0"
