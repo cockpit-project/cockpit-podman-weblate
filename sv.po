@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE_VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 08:51+0000\n"
-"PO-Revision-Date: 2026-12-14 20:18+0000\n"
+"PO-Revision-Date: 2026-12-19 03:09+0000\n"
 "Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
 "memory@weblate.org>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/cockpit/"
@@ -1305,7 +1305,7 @@ msgstr "UDP"
 #: src/PublishPort.jsx:128
 msgctxt "port protocol"
 msgid "Both"
-msgstr ""
+msgstr "Båda"
 
 #: src/Containers.jsx:64
 msgid "Failed to force remove container $0"
