@@ -7,8 +7,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 18:06+0000\n"
 "PO-Revision-Date: 2026-12-18 08:32+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/de/>\n"
 "Language: de\n"
@@ -205,7 +204,7 @@ msgstr "Überprüfung der Gesundheit"
 
 #: src/Containers.jsx:332 src/AutoUpdateModal.jsx:116
 msgid "Auto update"
-msgstr ""
+msgstr "Automatische Aktualisierung"
 
 #: src/Containers.jsx:357
 msgid "Terminal not available"
@@ -338,10 +337,8 @@ msgid "Containers"
 msgstr "Container"
 
 #: src/Containers.jsx:1015
-#, fuzzy
-#| msgid "Container port"
 msgid "Containers of pod $0"
-msgstr "Container-Port"
+msgstr "Container von Pod $0"
 
 #: src/Containers.jsx:1031
 msgid "Create container in pod"
@@ -497,7 +494,7 @@ msgstr "Fehlgeschlagen"
 
 #: src/AutoUpdateModal.jsx:27
 msgid "Rolled back"
-msgstr ""
+msgstr "Zurückgerollt"
 
 #: src/AutoUpdateModal.jsx:28
 msgid "Updated"
@@ -505,11 +502,11 @@ msgstr "Aktualisiert"
 
 #: src/AutoUpdateModal.jsx:29
 msgid "Update available"
-msgstr "Updates verfügbar"
+msgstr "Aktualisierung verfügbar"
 
 #: src/AutoUpdateModal.jsx:30
 msgid "Up to date"
-msgstr ""
+msgstr "Auf dem neuesten Stand"
 
 #: src/AutoUpdateModal.jsx:106 src/ImageRunModal.jsx:881
 #: src/ContainerDetails.jsx:39 src/Images.jsx:189
@@ -531,28 +528,25 @@ msgid "User:"
 msgstr "Benutzer:"
 
 #: src/AutoUpdateModal.jsx:137
-#, fuzzy
-#| msgid "Loading..."
 msgid "Updating..."
-msgstr "Wird geladen ..."
+msgstr "Wird aktualisiert ..."
 
 #: src/AutoUpdateModal.jsx:145
-#, fuzzy
-#| msgid "No containers"
 msgid "No auto-update containers"
-msgstr "Keine Container"
+msgstr "Keine Container mit automatischer Aktualisierung"
 
 #: src/AutoUpdateModal.jsx:146
 msgid "There are no containers with an auto-update configuration."
 msgstr ""
+"Es gibt keine Container mit einer automatischen Aktualisierungskonfiguration."
 
 #: src/AutoUpdateModal.jsx:147
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Auf Aktualisierungen wird geprüft ..."
 
 #: src/AutoUpdateModal.jsx:154
 msgid "Update"
-msgstr ""
+msgstr "Aktualisieren"
 
 #: src/AutoUpdateModal.jsx:160
 msgid "Close"
@@ -1311,7 +1305,7 @@ msgstr "Mehr anzeigen"
 
 #: src/ImageUsedBy.jsx:17
 msgid "No containers are using this image"
-msgstr "Keine Container benutzen dieses Image"
+msgstr "Dieses Abbild wird von keinem Container verwendet"
 
 #: src/ContainerLogs.jsx:46
 msgid "Loading logs..."
@@ -1319,7 +1313,7 @@ msgstr "Protokolle werden geladen ..."
 
 #: src/ContainerLogs.jsx:151
 msgid "Streaming disconnected"
-msgstr ""
+msgstr "Streaming getrennt"
 
 #: src/ImageDeleteModal.jsx:53
 msgid "Failed to force remove image $0"
