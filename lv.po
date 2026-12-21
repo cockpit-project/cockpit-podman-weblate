@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 08:44+0000\n"
-"PO-Revision-Date: 2026-12-15 09:10+0000\n"
+"PO-Revision-Date: 2026-12-21 11:09+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/lv/>\n"
@@ -420,7 +420,7 @@ msgstr "UDP"
 #: src/PublishPort.jsx:128
 msgctxt "port protocol"
 msgid "Both"
-msgstr ""
+msgstr "Abi"
 
 #: src/PublishPort.jsx:136 src/Env.jsx:101 src/Volume.jsx:87
 msgid "Remove item"
