@@ -6,8 +6,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 09:38+0000\n"
 "PO-Revision-Date: 2026-12-21 21:26+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Czech <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/cs/>\n"
 "Language: cs\n"
@@ -919,7 +918,7 @@ msgstr "Načítání záznamů událostí…"
 
 #: src/ContainerLogs.jsx:151
 msgid "Streaming disconnected"
-msgstr ""
+msgstr "Proud zpráv přerušen"
 
 #: src/ContainerIntegration.jsx:83
 msgid "Read-write access"
@@ -1308,7 +1307,7 @@ msgstr "UDP"
 #: src/PublishPort.jsx:128
 msgctxt "port protocol"
 msgid "Both"
-msgstr ""
+msgstr "Obojí"
 
 #: src/Containers.jsx:64
 msgid "Failed to force remove container $0"
@@ -1451,10 +1450,8 @@ msgid "Containers"
 msgstr "Kontejnery"
 
 #: src/Containers.jsx:1015
-#, fuzzy
-#| msgid "Container port"
 msgid "Containers of pod $0"
-msgstr "Port kontejneru"
+msgstr "Kontejnery podu $0"
 
 #: src/Containers.jsx:1031
 msgid "Create container in pod"
