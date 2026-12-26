@@ -10,8 +10,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 09:04+0000\n"
 "PO-Revision-Date: 2026-12-27 21:18+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-podman/ko/>\n"
 "Language: ko\n"
@@ -910,7 +909,7 @@ msgstr "기록 적재 중..."
 
 #: src/ContainerLogs.jsx:151
 msgid "Streaming disconnected"
-msgstr ""
+msgstr "스트리밍 끊김"
 
 #: src/ContainerIntegration.jsx:83
 msgid "Read-write access"
@@ -1435,10 +1434,8 @@ msgid "Containers"
 msgstr "컨테이너"
 
 #: src/Containers.jsx:1015
-#, fuzzy
-#| msgid "Container port"
 msgid "Containers of pod $0"
-msgstr "컨테이너 포트"
+msgstr "포드 $0의 컨테이너"
 
 #: src/Containers.jsx:1031
 msgid "Create container in pod"
